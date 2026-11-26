@@ -1,6 +1,8 @@
+import { WORDMARK_PATHS } from './logoPaths.js';
+
 /*
- * Lojistik kartları için marka renklerinde, düz vektör araç illüstrasyonları.
- * Eski düşük çözünürlüklü fotoğrafların yerini alır; her ölçüde keskin kalır.
+ * Lojistik kartları için kurumsal kimlik renklerinde ve resmi MUNDOiMEX logosuyla
+ * düz vektör araç illüstrasyonları.
  */
 
 const common = {
@@ -19,6 +21,9 @@ function Wheel({ cx, cy, r = 15 }) {
   );
 }
 
+const truckLogo = WORDMARK_PATHS.mundoimex;
+const truckLogoScale = 168 / truckLogo.width;
+
 export function TruckArt() {
   return (
     <svg {...common}>
@@ -36,29 +41,25 @@ export function TruckArt() {
         ))}
       </g>
       <rect x="14" y="52" width="238" height="14" rx="7" fill="#007f87" />
-      <rect x="14" y="132" width="238" height="16" rx="3" fill="#5cd2b0" />
-      <text
-        x="133"
-        y="104"
-        textAnchor="middle"
-        fontSize="19"
-        fontWeight="800"
-        letterSpacing="2"
-        fill="#fff"
-        style={{ fontFamily: 'var(--font)', fontStretch: '125%' }}
-      >
-        MUNDOIMEX
-      </text>
-      <path d="M96 114h74" stroke="#f98e18" strokeWidth="3" strokeLinecap="round" />
+      <rect x="14" y="132" width="238" height="16" rx="3" fill="#4accd4" />
+
+      {/* dorse üzerinde resmi MUNDOiMEX kurumsal logosu */}
+      <g transform={`translate(49 87) scale(${truckLogoScale.toFixed(5)})`}>
+        <path fill="#ffffff" d={truckLogo.ink} />
+        <path fill="#f56600" d={truckLogo.xLeft} />
+        <path fill="#4accd4" d={truckLogo.embTop} />
+        <path fill="#f56600" d={truckLogo.embBot} />
+      </g>
+      <path d="M88 118h90" stroke="#f56600" strokeWidth="2.5" strokeLinecap="round" />
 
       {/* çekici */}
-      <path d="M258 156V78q0-12 12-12h30q8 0 13 7l22 33q4 5 4 11v39z" fill="#f98e18" />
+      <path d="M258 156V78q0-12 12-12h30q8 0 13 7l22 33q4 5 4 11v39z" fill="#f56600" />
       <path d="M273 74h26q5 0 8 4l15 24h-49z" fill="#d9ecef" />
       <path d="M278 79h18l10 16h-28z" fill="#fff" opacity=".55" />
-      <rect x="258" y="112" width="12" height="44" fill="#d97806" />
+      <rect x="258" y="112" width="12" height="44" fill="#cc5500" />
       <rect x="332" y="124" width="10" height="9" rx="2" fill="#fff3b0" />
       <rect x="326" y="140" width="18" height="10" rx="2" fill="#0b2429" />
-      <path d="M258 146h86" stroke="#d97806" strokeWidth="2" />
+      <path d="M258 146h86" stroke="#cc5500" strokeWidth="2" />
       <rect x="254" y="150" width="96" height="10" rx="3" fill="#0b2429" />
 
       <Wheel cx="52" cy="160" />
@@ -88,7 +89,7 @@ export function PlaneArt() {
         {/* gövde */}
         <path d="M34 98c0-10 6-14 20-14h210c42 0 68 8 78 21-10 13-36 21-78 21H54c-14 0-20-4-20-14z" fill="#fff" />
         <path d="M34 98c0 10 6 14 20 14h210c42 0 68-8 78-21 0 0-4 20-80 26H54c-14 0-20-6-20-19z" fill="#e1ebed" />
-        <path d="M54 108h236c30 0 50-4 62-10" stroke="#5cd2b0" strokeWidth="5" fill="none" strokeLinecap="round" />
+        <path d="M54 108h236c30 0 50-4 62-10" stroke="#4accd4" strokeWidth="5" fill="none" strokeLinecap="round" />
         {/* kabin camı */}
         <path d="M322 96c8 1 14 4 18 9-8 4-16 6-28 6l6-13z" fill="#0b2a30" />
         {/* yolcu pencereleri */}
@@ -98,7 +99,7 @@ export function PlaneArt() {
           ))}
         </g>
         {/* kuyruk */}
-        <path d="M48 90L22 40h30l44 50z" fill="#f98e18" />
+        <path d="M48 90L22 40h30l44 50z" fill="#f56600" />
         <path d="M60 94l-20 12h38l12-14z" fill="#e1ebed" />
         {/* yakın kanat */}
         <path d="M206 108l-84 62h30l112-62z" fill="#d3e2e5" />
@@ -111,7 +112,7 @@ export function PlaneArt() {
   );
 }
 
-const containerColors = ['#f98e18', '#007f87', '#d21327', '#5cd2b0', '#fff', '#0b2a30', '#f98e18', '#d21327'];
+const containerColors = ['#f56600', '#007f87', '#ce142b', '#4accd4', '#fff', '#0b2a30', '#f56600', '#ce142b'];
 
 export function ShipArt() {
   const rows = [0, 1, 2];
@@ -120,7 +121,7 @@ export function ShipArt() {
       {/* güneş / ufuk */}
       <circle cx="292" cy="54" r="22" fill="#fff" opacity=".7" />
       <rect x="-600" y="150" width="1560" height="60" fill="#007f87" opacity=".18" />
-      <rect x="-600" y="176" width="1560" height="34" fill="#5cd2b0" opacity=".85" />
+      <rect x="-600" y="176" width="1560" height="34" fill="#4accd4" opacity=".85" />
       <rect x="-600" y="190" width="1560" height="20" fill="#007f87" />
 
       {/* konteynerler */}
@@ -153,19 +154,19 @@ export function ShipArt() {
           <rect key={i} x={72 + i * 13} y="98" width="9" height="7" rx="1" />
         ))}
       </g>
-      <rect x="82" y="24" width="8" height="18" fill="#f98e18" />
+      <rect x="82" y="24" width="8" height="18" fill="#f56600" />
       <rect x="82" y="24" width="8" height="5" fill="#0b2a30" />
 
       {/* gövde */}
       <path d="M26 120h316l-26 44H62z" fill="#0b2a30" />
       <path d="M32 130h304l-6 10H38z" fill="#12383f" opacity=".7" />
-      <path d="M52 152h270l-8 12H62z" fill="#d21327" />
+      <path d="M52 152h270l-8 12H62z" fill="#ce142b" />
       <path d="M342 120l14-8-6 20z" fill="#0b2a30" />
 
       {/* dalga */}
       <path
         d="M0 168c22 0 22 8 45 8s22-8 45-8 22 8 45 8 22-8 45-8 22 8 45 8 22-8 45-8 22 8 45 8 22-8 45-8v42H0z"
-        fill="#5cd2b0"
+        fill="#4accd4"
         opacity=".85"
       />
       <path

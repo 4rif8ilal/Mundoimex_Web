@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Reveal } from '../components/Reveal.jsx';
 import { Icon } from '../components/Icons.jsx';
+import { Wordmark } from '../components/Logo.jsx';
 import {
   HoverSlider,
   HoverSliderPanel,
@@ -115,8 +116,8 @@ export function Customs() {
       <div className="wrap">
         <div className="section__head section__head--row">
           <div>
-            <Reveal as="p" className="eyebrow eyebrow--red">
-              Gümrük Müşavirliği
+            <Reveal className="section__logo">
+              <Wordmark service="gumruk" withTitle size={22} />
             </Reveal>
             <Reveal as="h2" i={1} id="customs-title" className="h2">
               {customs.title}

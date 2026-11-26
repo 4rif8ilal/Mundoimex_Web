@@ -1,10 +1,10 @@
-import { Emblem } from '../components/Logo.jsx';
+import { Emblem, Wordmark } from '../components/Logo.jsx';
 import { Orbit } from '../components/Orbit.jsx';
 import { Icon } from '../components/Icons.jsx';
 import { Reveal } from '../components/Reveal.jsx';
 import { Timeline } from '../components/Timeline.jsx';
 import { useModal } from '../components/Modal.jsx';
-import { about, aboutStats, quality, logoStory, timeline } from '../data/content.js';
+import { about, aboutStats, company, quality, logoStory, timeline } from '../data/content.js';
 
 // Tarihçedeki duraklar, yörüngede dikey eksene göre simetrik dizildi (konumlar görselin %x, %y değeridir).
 // Üst ve alt ortada birer etiket, aralarında iki çift; yukarıdan aşağı, soldan sağa okununca sıra kronolojiktir.
@@ -109,6 +109,19 @@ export function AboutPage() {
                 </li>
               ))}
             </ul>
+            <div className="group-logos">
+              <h3 className="group-logos__title">Şirket logoları ve ünvanları</h3>
+              <ul className="group-logos__list">
+                {company.groupCompanies.map((item) => (
+                  <li key={item.service} className="group-logos__item">
+                    <Wordmark service={item.service} withTitle size={22} />
+                    <span className="group-logos__meta">
+                      {[item.office, item.domain].filter(Boolean).join(' · ')}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </Reveal>
         </div>
       </section>

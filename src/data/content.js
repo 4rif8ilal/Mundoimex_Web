@@ -3,8 +3,10 @@
 
 export const company = {
   name: 'Mundoimex',
-  legal: 'Mundoimex Gümrük Müşavirliği A.Ş.',
-  tagline: 'Global Lojistik ve Gümrük Müşavirliği',
+  legal: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
+  customsLegal: 'Mundoimex Gümrük Müşavirliği A.Ş.',
+  recyclingLegal: 'Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.',
+  tagline: 'Global Lojistik, Dış Ticaret ve Gümrük Müşavirliği',
   slogan: 'Tam Zamanında',
   phone: '0 212 852 4639',
   fax: '0 212 852 4640',
@@ -12,9 +14,28 @@ export const company = {
   email: 'info@mundoimex.com',
   address: [
     'Gökevler Mh. 2312 Sk. No:16-C',
-    'Ginza Corner Plaza Kat:3 Daire: 43-44',
+    'Ginza Corner Plaza Kat:3 Daire: 35 / 43-44',
     'E-5 Karayolu Yan Yol Üzeri, Hadımköy Metrobüs Durağı',
     '34522 Esenyurt / İSTANBUL',
+  ],
+  groupCompanies: [
+    {
+      service: 'lojistik',
+      legal: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
+      office: 'Kat:3 Daire: 35',
+      domain: 'www.mundoimex.com',
+    },
+    {
+      service: 'gumruk',
+      legal: 'Mundoimex Gümrük Müşavirliği A.Ş.',
+      office: 'Kat:3 Daire: 43-44',
+      domain: 'www.mundoimex.com',
+    },
+    {
+      service: 'geri-donusum',
+      legal: 'Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.',
+      office: 'Kat:3 Daire: 43',
+    },
   ],
   mapEmbed:
     'https://www.google.com/maps?q=Ginza+Corner+Plaza+Gökevler+Mh.+2312+Sk.+No:16-C+Esenyurt+İstanbul&hl=tr&z=16&output=embed',
@@ -32,7 +53,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: 'Global Lojistik ve Gümrük Müşavirliği',
+  eyebrow: 'Global Lojistik, Dış Ticaret ve Gümrük Müşavirliği',
   title: 'Gümrükte ve yolda, tam zamanında.',
   text: 'Kara, hava ve deniz taşımacılığı ile gümrüklü antrepo hizmetlerini; ithalat, ihracat ve danışmanlık süreçleriyle tek çatı altında, uçtan uca yönetiyoruz.',
 };
@@ -47,7 +68,7 @@ export const aboutStats = [
 
 export const about = {
   title: 'Sektördeki tecrübe, yeni bir çatı altında.',
-  text: 'Mundoimex Gümrük Müşavirliği Anonim Şirketi’nin kuruluşu yeni olsa da kurucu ortağımız ve yönetim kurulu başkanımız Rıdvan Haliloğlu’nun sektördeki tecrübesi yirmibeş yıllık bir geçmişe sahiptir.',
+  text: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş. ile Mundoimex Gümrük Müşavirliği A.Ş. çatısı altında faaliyet gösteren yapımızın kuruluşu yeni olsa da kurucu ortağımız ve yönetim kurulu başkanımız Rıdvan Haliloğlu’nun sektördeki tecrübesi yirmibeş yıllık bir geçmişe sahiptir.',
 };
 
 export const timeline = [
@@ -96,7 +117,7 @@ export const timeline = [
 export const quality = {
   title: 'Kalite politikamız',
   intro:
-    'Mundoimex Gümrük Müşavirliği; ekip ruhuyla çalışan, beklentileri aşan hizmetler sunarak müşteri memnuniyetini sağlayan, hizmetlerinde güvenilir ve kurumsallığını tamamlamış bir firma olarak benimsediği değerleri sürekli kılmayı hedeflemektedir.',
+    'Mundoimex; global lojistik, dış ticaret ve gümrük müşavirliği alanlarında ekip ruhuyla çalışan, beklentileri aşan hizmetler sunarak müşteri memnuniyetini sağlayan, hizmetlerinde güvenilir ve kurumsallığını tamamlamış bir yapı olarak benimsediği değerleri sürekli kılmayı hedeflemektedir.',
   items: [
     'Müşteri beklenti ve ihtiyaçlarını bilerek en etkin ve yaratıcı çözümleri en uygun maliyetle ve hızlı şekilde sunmak.',
     'Müşterilerin etkin şekilde bilgi alabilmesini sağlayacak bir iletişim ortamı sağlamak.',
@@ -111,8 +132,8 @@ export const logoStory = {
     'Ticaret, denetim ve uluslararası alanda faaliyetlerini yürüten Mundoimex; kontrollü, yükselen, dengeli, geleceği ve gelişmeyi düşünen, sektörde iddialı bir şirkettir.',
   items: [
     {
-      term: 'Dünya ve ekvator',
-      text: 'Uluslararası hizmeti temsilen dünya şekli soyutlanmıştır. Ortadan geçen çizgi ekvatoru temsil eder; iki yarım küre birbirinin etrafında dönerek şirketin sürekliliğini anlatır.',
+      term: 'Dünya ve ekinoks çizgisi',
+      text: 'Uluslararası hizmeti temsilen dünya şekli soyutlanmıştır. Amblemin eğimi dünyanın ekinoks çizgisini ifadesel olarak yansıtır; iki yarım küre birbirinin etrafında dönerek sürekliliği anlatır.',
     },
     {
       term: 'O yerine amblem',
@@ -123,38 +144,38 @@ export const logoStory = {
       text: 'X ile önceki harf arasında ileriyi gösteren gizli bir ok vardır. Ok ve X birlikte ileri görüşü, sürekliliği, verimliliği, güveni, uyumu, değişimi ve gelişimi vurgular.',
     },
     {
-      term: 'Oturmuş, geniş harfler',
-      text: 'Tipografinin oturmuş ve geniş yapısı, yere sağlam basan bir şirket imajı oluşturur.',
+      term: 'Dengeli ve geniş tipografi',
+      text: 'Harfler arasındaki mesafe ile amblem arasındaki mesafe birbirine eşittir; amblemin üst ve alt çıkıntıları harflere eşit uzaklıkta dengelenerek yere sağlam basan bir imaj oluşturur.',
     },
   ],
   colors: [
     {
       name: 'Turkuaz',
-      hex: '#5CD2B0',
+      hex: '#4ACCD4 · PANTONE 319 C',
       bg: 'var(--turkuaz)',
       ink: 'var(--ink)',
       text: 'Grubun tüm şirketlerinde ortak renk. Türk rengi olarak bilinen turkuaz, milli gücü ifade eder.',
     },
     {
-      name: 'Kırmızı',
-      hex: '#D21327',
-      bg: 'var(--gumruk)',
+      name: 'Turuncu',
+      hex: '#F56600 · PANTONE 165 C',
+      bg: 'var(--lojistik)',
       ink: '#fff',
-      text: 'Gümrük Müşavirliği: canlılık, denetim, kontrol, mücadele gücü, azim ve kararlılık.',
+      text: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.: güven esası, dışa dönüklük ve olgunluk.',
     },
     {
-      name: 'Turuncu',
-      hex: '#F98E18',
-      bg: 'var(--lojistik)',
-      ink: 'var(--ink)',
-      text: 'Global Lojistik: güven esası, dışa dönüklük ve olgunluk.',
+      name: 'Kırmızı',
+      hex: '#CE142B',
+      bg: 'var(--gumruk)',
+      ink: '#fff',
+      text: 'Mundoimex Gümrük Müşavirliği A.Ş.: canlılık, denetim, kontrol, mücadele gücü, azim ve kararlılık.',
     },
     {
       name: 'Yeşil',
-      hex: '#3E9B4F',
+      hex: '#4F8B0D',
       bg: 'var(--geri-donusum)',
       ink: '#fff',
-      text: 'Geri Dönüşüm: doğa, çevreyi koruma bilinci, geri kazanım, huzur ve yaratıcılık.',
+      text: 'Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.: doğa, çevreyi koruma bilinci, geri kazanım ve yaratıcılık.',
     },
   ],
 };
@@ -441,7 +462,7 @@ export const services = {
       text: 'Ekip ruhuyla çalışan, kendini geliştiren bir kadroda yerinizi alın. Başvuru formunu doldurun.',
       cta: 'Başvur',
       tone: 'var(--lojistik)',
-      hover: '#06191d',
+      hover: '#ffffff',
       art: 'kariyer',
     },
     {

@@ -9,7 +9,7 @@ export function Footer() {
     <footer className="footer on-dark" id="iletisim">
       <div className="wrap footer__grid">
         <div className="footer__brand">
-          <Wordmark service="gumruk" size={30} />
+          <Wordmark service="lojistik" withTitle size={28} />
           <p>{company.tagline}</p>
           <p className="footer__slogan">“{company.slogan}”</p>
         </div>
@@ -41,7 +41,9 @@ export function Footer() {
         </div>
       </div>
       <div className="wrap footer__bar">
-        <span>© {new Date().getFullYear()} {company.legal}</span>
+        <span>
+          © {new Date().getFullYear()} {company.legal} · {company.customsLegal}
+        </span>
         <span>Tüm hakları saklıdır.</span>
       </div>
     </footer>

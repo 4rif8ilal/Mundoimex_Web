@@ -1,17 +1,17 @@
 /* ==========================================================================
    Mundoimex arayüz tokenları
-   Marka renkleri logodan ve mundoimex.com'dan; yüzey, gölge ve ölçüler
-   modern kurumsal bir arayüz için yeniden tanımlandı.
+   Marka renkleri resmi kurumsal kimlik kılavuzundan (PANTONE 319 C, PANTONE 165 C,
+   şirket logoları); yüzey, gölge ve ölçüler kurumsal arayüz için tanımlandı.
    ========================================================================== */
 
 :root {
-  /* --- Marka --- */
-  --turkuaz: #5cd2b0;
+  /* --- Marka (Kurumsal Kimlik PDF) --- */
+  --turkuaz: #4accd4;
   --teal: #007f87;
   --teal-dark: #00636a;
-  --gumruk: #d21327;
-  --lojistik: #f98e18;
-  --geri-donusum: #3e9b4f;
+  --gumruk: #ce142b;
+  --lojistik: #f56600;
+  --geri-donusum: #4f8b0d;
 
   /* --- Yüzeyler --- */
   --white: #ffffff;

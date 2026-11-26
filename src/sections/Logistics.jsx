@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { Reveal } from '../components/Reveal.jsx';
 import { Icon } from '../components/Icons.jsx';
+import { Wordmark } from '../components/Logo.jsx';
 import { useModal } from '../components/Modal.jsx';
 import { vehicleArt } from '../components/Vehicles.jsx';
 import { logistics } from '../data/content.js';
@@ -62,8 +63,8 @@ export function Logistics() {
       <div className="wrap">
         <div className="section__head section__head--row">
           <div>
-            <Reveal as="p" className="eyebrow eyebrow--orange">
-              Global Lojistik
+            <Reveal className="section__logo">
+              <Wordmark service="lojistik" withTitle size={22} />
             </Reveal>
             <Reveal as="h2" i={1} id="logistics-title" className="h2">
               {logistics.title}

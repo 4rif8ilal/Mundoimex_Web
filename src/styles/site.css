@@ -64,7 +64,7 @@
   color: var(--gumruk);
 }
 .eyebrow--orange {
-  color: #c96a00;
+  color: #d45600;
 }
 .on-dark .eyebrow--orange {
   color: var(--lojistik);
@@ -154,7 +154,7 @@
 }
 .on-dark .btn--primary:hover,
 .hero .btn--primary:hover {
-  background: #7fe0c3;
+  background: #72dbe2;
 }
 .btn--ghost {
   color: #fff;
@@ -203,10 +203,11 @@
   width: var(--emblem-size);
   height: var(--emblem-size);
   aspect-ratio: 1;
-  object-fit: contain;
+  overflow: visible;
 }
 .emblem--spin {
   animation: spin 90s linear infinite;
+  transform-origin: 50% 50%;
 }
 @keyframes spin {
   to {
@@ -216,26 +217,24 @@
 
 .wordmark {
   display: inline-flex;
-  align-items: baseline;
-  gap: 0.04em;
-  font-stretch: 125%;
-  font-weight: 800;
-  letter-spacing: -0.01em;
+  align-items: center;
   line-height: 1;
   color: var(--ink);
-  white-space: nowrap;
+  max-width: 100%;
 }
-.wordmark__o {
-  align-self: center;
-  margin-inline: 0.03em;
-}
-.wordmark__x {
-  width: 0.7em;
-  height: 0.7em;
-  margin-left: 0.04em;
+.wordmark__svg {
+  display: block;
+  height: var(--wordmark-h, 28px);
+  width: auto;
+  max-width: 100%;
+  overflow: visible;
 }
 .on-dark .wordmark {
-  color: var(--ink-inverse);
+  color: #ffffff;
+}
+
+.section__logo {
+  margin-bottom: 14px;
 }
 
 /* ==========================================================================
@@ -271,7 +270,9 @@
   gap: 24px;
 }
 /* Hero koyu olduğu için üstte yazı açık renk */
-.header:not(.is-scrolled):not(.is-open) .wordmark,
+.header:not(.is-scrolled):not(.is-open) .wordmark {
+  color: #ffffff;
+}
 .header:not(.is-scrolled):not(.is-open) .header__link {
   color: var(--ink-inverse);
 }
@@ -394,7 +395,7 @@
   padding-top: calc(var(--header-h) + clamp(40px, 7vw, 96px));
   background:
     radial-gradient(900px 520px at 80% 20%, rgba(0, 127, 135, 0.45), transparent 62%),
-    radial-gradient(600px 400px at 0% 100%, rgba(92, 210, 176, 0.14), transparent 70%),
+    radial-gradient(600px 400px at 0% 100%, rgba(74, 204, 212, 0.16), transparent 70%),
     var(--navy);
   overflow: hidden;
 }
@@ -453,7 +454,7 @@
   place-items: center;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.04);
-  box-shadow: 0 0 80px rgba(92, 210, 176, 0.25);
+  box-shadow: 0 0 80px rgba(74, 204, 212, 0.25);
 }
 .orbit__core .emblem {
   width: 82%;
@@ -983,6 +984,39 @@
   line-height: 1.5;
 }
 
+.group-logos {
+  display: grid;
+  gap: 14px;
+  margin-top: 4px;
+}
+.group-logos__title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.group-logos__list {
+  display: grid;
+  gap: 12px;
+}
+.group-logos__item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 16px 20px;
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.group-logos__meta {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  font-weight: 550;
+}
+
 /* ==========================================================================
    Gümrük çözümleri
    ========================================================================== */
@@ -1206,12 +1240,12 @@
   height: 48px;
   margin-bottom: 8px;
   border-radius: 14px;
-  background: rgba(210, 19, 39, 0.09);
+  background: rgba(206, 20, 43, 0.09);
   color: var(--gumruk);
 }
 .card__icon--orange {
-  background: rgba(249, 142, 24, 0.14);
-  color: #c96a00;
+  background: rgba(245, 102, 0, 0.12);
+  color: #d45600;
 }
 .askiya__cta {
   display: flex;
@@ -1293,7 +1327,7 @@
 .showcase__go:hover {
   background: var(--lojistik);
   border-color: var(--lojistik);
-  color: var(--navy);
+  color: #fff;
   transform: rotate(45deg);
 }
 .showcase__media {
@@ -1733,7 +1767,7 @@
   color: var(--teal);
 }
 .clist--inverse .icon {
-  background: rgba(92, 210, 176, 0.14);
+  background: rgba(74, 204, 212, 0.14);
   color: var(--turkuaz);
 }
 .clist--inverse .clist__k {

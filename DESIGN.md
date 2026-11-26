@@ -7,10 +7,11 @@ arayüz modern kurumsal bir dille sıfırdan yeniden yazılmıştır. Tüm değe
 
 | Rol | Token | Değer |
 | --- | --- | --- |
-| Turkuaz (grup rengi) | `--turkuaz` | `#5CD2B0` |
+| Turkuaz (grup rengi, PANTONE 319 C) | `--turkuaz` | `#4ACCD4` |
 | Derin turkuaz (birincil düğme, bağlantı) | `--teal` | `#007F87` |
-| Gümrük (kırmızı) | `--gumruk` | `#D21327` |
-| Lojistik (turuncu) | `--lojistik` | `#F98E18` |
+| Lojistik / ana marka (turuncu, PANTONE 165 C) | `--lojistik` | `#F56600` |
+| Gümrük (kırmızı) | `--gumruk` | `#CE142B` |
+| Geri dönüşüm (yeşil, Mundowrcx) | `--geri-donusum` | `#4F8B0D` |
 | Koyu zemin | `--navy` | `#06191D` |
 | Açık yüzeyler | `--surface`, `--line` | `#F3F8F8`, `#D8E4E6` |
 
@@ -44,7 +45,7 @@ npm run dev
 
 ## Açık noktalar
 
-- Logo, yüksek çözünürlüklü saydam WebP; kürenin merkezi görselin ortasında, böylece yerinde döner. Kurumsal kimlik dosyası (AI/SVG) varsa değiştirilmeli.
+- Logolar (`MUNDOiMEX`, `MUNDOWRCX`, bağımsız ekinoks amblemi ve Open Sans Platin ünvan alt yazıları), resmi kurumsal kimlik PDF dosyasından birebir SVG vektör yolları olarak çıkarılmıştır (`src/components/logoPaths.js`, `src/components/Logo.jsx`).
 - Araç görselleri (`public/img`) eski siteden, düşük çözünürlüklü; yüksek çözünürlüklü sürümleri istenmeli.
 - Formlar gerçek bir e-posta/API servisine bağlanmadı (şimdilik `mailto:`). Kariyer formunda CV eki için dosya yükleme backend gerektirir.
 - Sitedeki metinlerde yazım hataları düzeltildi ve tekrar eden maddeler birleştirildi (`src/data/content.js`).
