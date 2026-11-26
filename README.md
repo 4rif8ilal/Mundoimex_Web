@@ -1,101 +1,99 @@
-# Mundoimex Corporate Web Demo
+# Mundoimex Kurumsal Web Sitesi
 
-Modern, responsive corporate web application built with React and Vite for **Mundoimex Global Lojistik ve Dış Ticaret A.Ş.** and **Mundoimex Gümrük Müşavirliği A.Ş.**
+**Mundoimex Global Lojistik ve Dış Ticaret A.Ş.** ile **Mundoimex Gümrük Müşavirliği A.Ş.** için React ve Vite ile sıfırdan geliştirilmiş, modern ve duyarlı (responsive) kurumsal web arayüzü.
 
-- **Repository:** https://github.com/yigit-cevik/Munodimex_demo
-- **Live Demo (GitHub Pages):** https://yigit-cevik.github.io/Munodimex_demo/
-
----
-
-## Overview
-
-Designed around Mundoimex's *"Tam Zamanında"* ("Just in Time") principle, this application streamlines access to core logistics, warehousing, and customs brokerage services while presenting the group's history, quality policy, and official corporate identity on a dedicated About page.
-
-### Key Highlights
-
-- **Official Vector Brand System:** Exact Bézier SVG reconstructions from the corporate identity manual—including the equinox-tilted globe emblem (`Emblem`), primary and division wordmarks (`MUNDOiMEX` & `MUNDOWRCX`), and `Open Sans Platin` subtitled legal lockups (`Wordmark`).
-- **Adaptive Surface Rules:** Automatic positive/negative color adaptation across dark, light, turquoise, and accent surfaces.
-- **Official Brand Palette:**
-  - **Turquoise (`--turkuaz`):** `#4ACCD4` *(PANTONE 319 C — Group shared color)*
-  - **Orange (`--lojistik`):** `#F56600` *(PANTONE 165 C — Mundoimex Global Lojistik ve Dış Ticaret A.Ş.)*
-  - **Red (`--gumruk`):** `#CE142B` *(Mundoimex Gümrük Müşavirliği A.Ş.)*
-  - **Green (`--geri-donusum`):** `#4F8B0D` *(Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.)*
+- **Canlı Site (GitHub Pages):** https://yigit-cevik.github.io/Mundoimex_Web/
+- **Kaynak Depo:** https://github.com/yigit-cevik/Mundoimex_Web
 
 ---
 
-## Pages & Sections
+## Genel Bakış
 
-| Route | Description |
+Mundoimex’in **“Tam Zamanında”** ilkesi doğrultusunda tasarlanan bu arayüz; ziyaretçilerin kara, hava ve deniz taşımacılığı, gümrüklü/gümrüksüz depolama ve gümrük müşavirliği hizmetlerine en hızlı şekilde ulaşmasını ve tek tıkla aksiyon almasını (teklif talebi, telefon, e-posta, konum) hedefler. Kurum tarihçesi, kalite politikası ve kurumsal kimlik hikâyesi ise ayrı bir **Hakkımızda** sayfasında sunulur.
+
+### Öne Çıkan Özellikler
+
+- **Resmi Vektör Logo Sistemi:** Kurumsal kimlik kılavuzundan birebir çıkarılmış SVG Bézier vektör logoları (`Emblem`, `Wordmark`, `logoPaths.js`); ünvansız ana marka kullanımı ile `Open Sans Platin` ünvanlı şirket logolarını ve açık/koyu zemin kurallarını otomatik destekler.
+- **Kurumsal Renk Paleti:**
+  - **Turkuaz (`--turkuaz`):** `#4ACCD4` *(PANTONE 319 C — Grup ortak rengi)*
+  - **Turuncu (`--lojistik`):** `#F56600` *(PANTONE 165 C — Mundoimex Global Lojistik ve Dış Ticaret A.Ş.)*
+  - **Kırmızı (`--gumruk`):** `#CE142B` *(Mundoimex Gümrük Müşavirliği A.Ş.)*
+  - **Derin Turkuaz (`--teal`):** `#007F87` *(Birincil etkileşim ve bağlantı vurgusu)*
+- **Hızlı ve Sunucusuz Etkileşim:** Teklif ve kariyer formları harici bir arka uç gerektirmeden ziyaretçinin e-posta istemcisinde `info@mundoimex.com` adresine hazır mesaj oluşturur.
+
+---
+
+## Sayfalar ve Bölümler
+
+| Adres | İçerik |
 | --- | --- |
-| `/` | **Home:** Hero with animated orbital emblem & quick-action bar, **Gümrük Çözümleri** (İthalat, İhracat, Askıya Alma, Danışmanlık interactive tabs & hover slider), **Lojistik Çözümleri** (Kara, Hava, Deniz custom vector showcase cards), **Depolama** (bonded & non-bonded warehouse capabilities), and **E-Gümrük · Kariyer · Teklif** interactive cards |
-| `/#/hakkimizda` | **About (`Hakkımızda`):** Key figures, scroll-driven interactive **Timeline** of Mundoimex's 25+ year industry background, **Quality Policy**, **Logo Story**, Pantone color swatches, and the **Group Companies** showcase |
+| `/` | **Ana Sayfa:** Dönen ekinoks amblemli Hero ve 4 hızlı erişim aksiyonu, **Gümrük Çözümleri** (İthalat, İhracat, Askıya Alma, Danışmanlık sekmeleri), **Lojistik Çözümleri** (Kara, Hava, Deniz özel vektör kartları), **Depolama** (antrepo ve depo yönetimi) ve **Dijital Hizmetler** (E-Gümrük, Kariyer, Teklif) |
+| `/#/hakkimizda` | **Hakkımızda:** Temel göstergeler, kaydırma duyarlı etkileşimli **Tarihçe Zaman Çizgisi**, **Kalite Politikası**, **Logonun Hikâyesi**, Pantone renk kartelası ve **Şirket Logoları** |
 
-### Modals & Forms
+### Açılır Pencereler (Modal)
 
-Accessible modal dialogs (`Esc`, backdrop click, focus restoration) handle:
-- **Teklif Formu** (Quote Request)
-- **Kariyer Başvurusu** (Career Application)
-- **E-Gümrük Uygulamaları** (ICS, EORI, AEO, REX, Single Window, SEA)
-- **İletişim** (Address, phone/fax/email details, and embedded Google Maps)
-
-Forms operate serverless by composing pre-filled `mailto:info@mundoimex.com` messages in the visitor's email client.
+Klavye erişilebilirliğine (`Esc`, odak geri dönüşü, dış tıklama) sahip pencereler:
+- **Teklif Formu**
+- **Kariyer Başvurusu**
+- **E-Gümrük Uygulamaları** (ICS, EORI, AEO, REX, Tek Pencere, SEA)
+- **İletişim ve Konum** (İletişim bilgileri ve gömülü Google Haritalar)
 
 ---
 
-## Tech Stack
+## Teknoloji Yığını
 
-- **Framework:** [React 18](https://react.dev/) + [Vite 5](https://vitejs.dev/)
-- **Animations:** [Motion](https://motion.dev/) (`motion/react`)
-- **Typography:** [Archivo Variable](https://fontsource.org/fonts/archivo) (`@fontsource-variable/archivo`)
-- **Styling:** Custom CSS with design tokens (`src/styles/tokens.css`, `src/styles/base.css`, `src/styles/site.css`)
-- **Deployment:** `gh-pages` static deployment (`base: './'` for portable subpath hosting)
+- **Arayüz:** [React 18](https://react.dev/) + [Vite 5](https://vitejs.dev/)
+- **Animasyonlar:** [Motion](https://motion.dev/) (`motion/react`)
+- **Tipografi:** [Archivo Variable](https://fontsource.org/fonts/archivo) (`@fontsource-variable/archivo`)
+- **Stil Mimarisi:** Özel CSS tasarım tokenları (`src/styles/tokens.css`, `src/styles/base.css`, `src/styles/site.css`)
+- **Yayınlama:** `gh-pages` dalı üzerinden GitHub Pages statik yayını
 
 ---
 
-## Project Structure
+## Proje Yapısı
 
 ```text
-├── public/                 # SVG & PNG favicons and static assets
+├── public/                 # SVG ve PNG favicon dosyaları ile statik varlıklar
 ├── src/
-│   ├── assets/             # High-resolution emblem WebP asset
+│   ├── assets/             # Yüksek çözünürlüklü amblem görseli
 │   ├── components/         # Logo, logoPaths, Header, Footer, Orbit, Timeline, HoverSlider, Vehicles, Modal
 │   ├── data/
-│   │   └── content.js      # Centralized site copy, company metadata, and group structure
-│   ├── pages/              # Site (Home) and AboutPage (#/hakkimizda)
+│   │   └── content.js      # Tüm site metinleri, şirket ünvanları ve iletişim verileri
+│   ├── pages/              # Site (Ana Sayfa) ve AboutPage (Hakkımızda)
 │   ├── sections/           # Hero, Customs, Logistics, Storage, Services
 │   ├── styles/             # tokens.css, base.css, site.css
-│   ├── App.jsx             # Hash-based route switcher & modal configuration
-│   └── main.jsx            # Application entry point
-├── DESIGN.md               # UI/UX and brand design notes
-├── index.html              # Root HTML document
-└── vite.config.js          # Vite configuration
+│   ├── App.jsx             # Hash tabanlı sayfa yönlendirmesi ve modal yönetimi
+│   └── main.jsx            # Uygulama giriş noktası
+├── DESIGN.md               # Arayüz ve kurumsal kimlik tasarım notları
+├── index.html              # Kök HTML belgesi
+└── vite.config.js          # Vite yapılandırması (/Mundoimex_Web/ taban yolu)
 ```
 
 ---
 
-## Getting Started
+## Kurulum ve Çalıştırma
 
-### Prerequisites
+### Gereksinimler
 
-- [Node.js](https://nodejs.org/) 18+ and `npm`
+- [Node.js](https://nodejs.org/) 18 veya üzeri ve `npm`
 
-### Installation & Local Development
+### Yerel Geliştirme Ortamı
 
 ```bash
 npm install
 npm run dev
 ```
 
-### Production Build & Local Preview
+### Üretim Derlemesi ve Önizleme
 
 ```bash
 npm run build
 npm run preview
 ```
 
-### Deploy to GitHub Pages
+### GitHub Pages Yayını (`gh-pages` Dalı)
 
-Builds the production bundle into `dist/` and publishes it to the `gh-pages` branch:
+Projeyi `dist/` klasörüne derler ve doğrudan `gh-pages` dalına yayınlar:
 
 ```bash
 npm run deploy
@@ -103,6 +101,6 @@ npm run deploy
 
 ---
 
-## License & Attribution
+## Lisans ve İçerik
 
-All trademarks, company names, logos, and corporate content belong to **Mundoimex Global Lojistik ve Dış Ticaret A.Ş.**, **Mundoimex Gümrük Müşavirliği A.Ş.**, and **Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.**
+Marka adı, kurumsal logolar, metinler ve görseller **Mundoimex Global Lojistik ve Dış Ticaret A.Ş.** ile **Mundoimex Gümrük Müşavirliği A.Ş.**’ye aittir.

@@ -11,7 +11,6 @@ arayüz modern kurumsal bir dille sıfırdan yeniden yazılmıştır. Tüm değe
 | Derin turkuaz (birincil düğme, bağlantı) | `--teal` | `#007F87` |
 | Lojistik / ana marka (turuncu, PANTONE 165 C) | `--lojistik` | `#F56600` |
 | Gümrük (kırmızı) | `--gumruk` | `#CE142B` |
-| Geri dönüşüm (yeşil, Mundowrcx) | `--geri-donusum` | `#4F8B0D` |
 | Koyu zemin | `--navy` | `#06191D` |
 | Açık yüzeyler | `--surface`, `--line` | `#F3F8F8`, `#D8E4E6` |
 
@@ -45,7 +44,7 @@ npm run dev
 
 ## Açık noktalar
 
-- Logolar (`MUNDOiMEX`, `MUNDOWRCX`, bağımsız ekinoks amblemi ve Open Sans Platin ünvan alt yazıları), resmi kurumsal kimlik PDF dosyasından birebir SVG vektör yolları olarak çıkarılmıştır (`src/components/logoPaths.js`, `src/components/Logo.jsx`).
+- Logolar (`MUNDOiMEX`, bağımsız ekinoks amblemi ve Open Sans Platin ünvan alt yazıları), resmi kurumsal kimlik PDF dosyasından birebir SVG vektör yolları olarak çıkarılmıştır (`src/components/logoPaths.js`, `src/components/Logo.jsx`).
 - Araç görselleri (`public/img`) eski siteden, düşük çözünürlüklü; yüksek çözünürlüklü sürümleri istenmeli.
 - Formlar gerçek bir e-posta/API servisine bağlanmadı (şimdilik `mailto:`). Kariyer formunda CV eki için dosya yükleme backend gerektirir.
 - Sitedeki metinlerde yazım hataları düzeltildi ve tekrar eden maddeler birleştirildi (`src/data/content.js`).

@@ -5,7 +5,6 @@ export const company = {
   name: 'Mundoimex',
   legal: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
   customsLegal: 'Mundoimex Gümrük Müşavirliği A.Ş.',
-  recyclingLegal: 'Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.',
   tagline: 'Global Lojistik, Dış Ticaret ve Gümrük Müşavirliği',
   slogan: 'Tam Zamanında',
   phone: '0 212 852 4639',
@@ -30,11 +29,6 @@ export const company = {
       legal: 'Mundoimex Gümrük Müşavirliği A.Ş.',
       office: 'Kat:3 Daire: 43-44',
       domain: 'www.mundoimex.com',
-    },
-    {
-      service: 'geri-donusum',
-      legal: 'Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.',
-      office: 'Kat:3 Daire: 43',
     },
   ],
   mapEmbed:
@@ -169,13 +163,6 @@ export const logoStory = {
       bg: 'var(--gumruk)',
       ink: '#fff',
       text: 'Mundoimex Gümrük Müşavirliği A.Ş.: canlılık, denetim, kontrol, mücadele gücü, azim ve kararlılık.',
-    },
-    {
-      name: 'Yeşil',
-      hex: '#4F8B0D',
-      bg: 'var(--geri-donusum)',
-      ink: '#fff',
-      text: 'Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.: doğa, çevreyi koruma bilinci, geri kazanım ve yaratıcılık.',
     },
   ],
 };

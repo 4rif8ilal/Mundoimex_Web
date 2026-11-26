@@ -1,12 +1,11 @@
 import { EMBLEM_PATHS, SUBTITLE_PATHS, WORDMARK_PATHS } from './logoPaths.js';
 
 /*
- * Mundoimex & Mundowrcx kurumsal kimlik vektör logoları (resmi tasarım PDF'inden birebir).
+ * Mundoimex kurumsal kimlik vektör logoları (resmi tasarım PDF'inden birebir).
  *
  * Hizmet / şirket varyantları (`service`):
  *  - 'lojistik' (varsayılan, ana marka): Turkuaz (#4ACCD4) + Turuncu (#F56600) — Mundoimex Global Lojistik ve Dış Ticaret A.Ş.
  *  - 'gumruk': Turkuaz (#4ACCD4) + Kırmızı (#CE142B) — Mundoimex Gümrük Müşavirliği A.Ş.
- *  - 'geri-donusum': Turkuaz (#4ACCD4) + Yeşil (#4F8B0D) — Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.
  *
  * Zemin kuralları (`surface`, PDF s. 6–7):
  *  - 'auto': harfler `currentColor` (açık zeminde koyu, `.on-dark` zeminde beyaz), amblem kendi renklerinde
@@ -19,7 +18,6 @@ import { EMBLEM_PATHS, SUBTITLE_PATHS, WORDMARK_PATHS } from './logoPaths.js';
 const SERVICE_ACCENT = {
   lojistik: 'var(--lojistik)',
   gumruk: 'var(--gumruk)',
-  'geri-donusum': 'var(--geri-donusum)',
   grup: 'var(--lojistik)',
 };
 
@@ -31,10 +29,6 @@ const BRAND_LABELS = {
   gumruk: {
     short: 'Mundoimex',
     titled: 'Mundoimex Gümrük Müşavirliği A.Ş.',
-  },
-  'geri-donusum': {
-    short: 'Mundowrcx',
-    titled: 'Mundowrcx Geri Dönüşüm Sanayi ve Ticaret A.Ş.',
   },
   grup: {
     short: 'Mundoimex',
@@ -80,7 +74,7 @@ export function Emblem({ size = 64, service = 'lojistik', surface = 'auto', spin
 }
 
 /**
- * Kurumsal yazı logosu (`MUNDOiMEX` veya `MUNDOWRCX`).
+ * Kurumsal yazı logosu (`MUNDOiMEX`).
  * `size`: ana logonun piksel yüksekliğidir (`withTitle` açıldığında ana logo boyu korunur, ünvan altına eklenir).
  */
 export function Wordmark({
@@ -91,9 +85,8 @@ export function Wordmark({
   label,
   className = '',
 }) {
-  const key = service === 'geri-donusum' ? 'mundowrcx' : 'mundoimex';
-  const base = WORDMARK_PATHS[key];
-  const subKey = service === 'grup' ? 'lojistik' : service;
+  const base = WORDMARK_PATHS.mundoimex;
+  const subKey = service === 'gumruk' ? 'gumruk' : 'lojistik';
   const sub = withTitle ? SUBTITLE_PATHS[subKey] : null;
   const viewH = sub ? sub.titledHeight : base.height;
   const heightRatio = viewH / base.height;

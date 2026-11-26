@@ -116,7 +116,7 @@ export function AboutPage() {
                   <li key={item.service} className="group-logos__item">
                     <Wordmark service={item.service} withTitle size={22} />
                     <span className="group-logos__meta">
-                      {[item.office, item.domain].filter(Boolean).join(' · ')}
+                      {item.office} · {item.domain}
                     </span>
                   </li>
                 ))}
