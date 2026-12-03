@@ -4,37 +4,27 @@
 export const company = {
   name: 'Mundoimex',
   legal: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
-  customsLegal: 'Mundoimex Gümrük Müşavirliği A.Ş.',
-  tagline: 'Global Lojistik, Dış Ticaret ve Gümrük Müşavirliği',
+  tagline: 'Global Lojistik ve Dış Ticaret',
   slogan: 'Tam Zamanında',
-  phone: '0 212 852 4639',
-  fax: '0 212 852 4640',
-  skype: 'mundoimex',
-  email: 'info@mundoimex.com',
+  phone: '+90 212 852 4640',
+  email: 'mundoimex@mundoimex.com',
   address: [
-    'Gökevler Mh. 2312 Sk. No:16-C',
-    'Ginza Corner Plaza Kat:3 Daire: 35 / 43-44',
-    'E-5 Karayolu Yan Yol Üzeri, Hadımköy Metrobüs Durağı',
-    '34522 Esenyurt / İSTANBUL',
+    'Yeşilköy Mah. Atatürk Cad. EGS Business Park',
+    'No: 12 İç Kapı No: 1',
+    'Bakırköy / İSTANBUL',
   ],
   groupCompanies: [
     {
       service: 'lojistik',
       legal: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
-      office: 'Kat:3 Daire: 35',
-      domain: 'www.mundoimex.com',
-    },
-    {
-      service: 'gumruk',
-      legal: 'Mundoimex Gümrük Müşavirliği A.Ş.',
-      office: 'Kat:3 Daire: 43-44',
+      office: 'Bakırköy / İstanbul',
       domain: 'www.mundoimex.com',
     },
   ],
   mapEmbed:
-    'https://www.google.com/maps?q=Ginza+Corner+Plaza+Gökevler+Mh.+2312+Sk.+No:16-C+Esenyurt+İstanbul&hl=tr&z=16&output=embed',
+    'https://www.google.com/maps?q=EGS+Business+Park+Yeşilköy+Mah.+Atatürk+Cad.+No:12+Bakırköy+İstanbul&hl=tr&z=16&output=embed',
   mapUrl:
-    'https://www.google.com/maps/search/?api=1&query=Ginza+Corner+Plaza+Gökevler+Mh.+2312+Sk.+No:16-C+Esenyurt+İstanbul',
+    'https://www.google.com/maps/search/?api=1&query=EGS+Business+Park+Yeşilköy+Mah.+Atatürk+Cad.+No:12+Bakırköy+İstanbul',
 };
 
 export const nav = [
@@ -47,7 +37,7 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: 'Global Lojistik, Dış Ticaret ve Gümrük Müşavirliği',
+  eyebrow: 'Global Lojistik ve Dış Ticaret',
   title: 'Gümrükte ve yolda, tam zamanında.',
   text: 'Kara, hava ve deniz taşımacılığı ile gümrüklü antrepo hizmetlerini; ithalat, ihracat ve danışmanlık süreçleriyle tek çatı altında, uçtan uca yönetiyoruz.',
 };
@@ -62,7 +52,7 @@ export const aboutStats = [
 
 export const about = {
   title: 'Sektördeki tecrübe, yeni bir çatı altında.',
-  text: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş. ile Mundoimex Gümrük Müşavirliği A.Ş. çatısı altında faaliyet gösteren yapımızın kuruluşu yeni olsa da kurucu ortağımız ve yönetim kurulu başkanımız Rıdvan Haliloğlu’nun sektördeki tecrübesi yirmibeş yıllık bir geçmişe sahiptir.',
+  text: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.’nin kuruluşu yeni olsa da kurucu ortağımız ve yönetim kurulu başkanımız Rıdvan Haliloğlu’nun sektördeki tecrübesi yirmibeş yıllık bir geçmişe sahiptir.',
 };
 
 export const timeline = [
@@ -71,14 +61,14 @@ export const timeline = [
     tag: 'Tecrübe',
     icon: 'clock',
     tone: 'turkuaz',
-    title: 'Gümrük müşavirliğinde bir kariyer',
+    title: 'Dış ticaret ve gümrükte bir kariyer',
     text: 'Kurucu ortağımız ve yönetim kurulu başkanımız Rıdvan Haliloğlu’nun sektördeki tecrübesi yirmibeş yıllık bir geçmişe sahiptir.',
   },
   {
     when: 'ONEL',
     tag: 'İlk şirket',
     icon: 'user',
-    tone: 'gumruk',
+    tone: 'lojistik',
     title: 'ONEL Gümrük Müşavirliği',
     text: 'Kurduğu ve yönettiği ONEL Gümrük Müşavirliği’ni Türkiye’nin beş farklı bölgesinde şubeler kurarak büyüttü ve yüz çalışanlı bir işletmeye dönüştürdü.',
   },
@@ -86,7 +76,7 @@ export const timeline = [
     when: 'Büyüme',
     tag: 'Entegrasyon',
     icon: 'truck',
-    tone: 'lojistik',
+    tone: 'turkuaz',
     title: 'Lojistik ve sigorta ile güçlenen yapı',
     text: 'Gümrükleme şirketini önce bir lojistik şirketiyle, ardından bir sigorta şirketiyle destekleyerek yapıyı güçlendirdi.',
   },
@@ -94,7 +84,7 @@ export const timeline = [
     when: 'DHL',
     tag: 'Global deneyim',
     icon: 'globe',
-    tone: 'turkuaz',
+    tone: 'lojistik',
     title: 'DHL Global Forwarding',
     text: 'Korn Ferry International’ın MENAT Bölge Başkanı Şerif Kaynar tarafından DHL Global Forwarding’e yönetici olarak transfer edildi. Yaklaşık dört yıl boyunca sıfırdan bir gümrük departmanı kurdu ve geliştirdi.',
   },
@@ -102,7 +92,7 @@ export const timeline = [
     when: '2015',
     tag: 'Kuruluş',
     icon: 'check',
-    tone: 'gumruk',
+    tone: 'lojistik',
     title: 'Mundoimex doğdu',
     text: 'DHL’deki proje tamamlandıktan sonra kendi isteğiyle ayrılarak 2015 yılında Mundoimex’i kurdu. Bugün “Tam Zamanında” ilkesiyle hizmet veriyoruz.',
   },
@@ -144,25 +134,25 @@ export const logoStory = {
   ],
   colors: [
     {
-      name: 'Turkuaz',
-      hex: '#4ACCD4 · PANTONE 319 C',
-      bg: 'var(--turkuaz)',
-      ink: 'var(--ink)',
-      text: 'Grubun tüm şirketlerinde ortak renk. Türk rengi olarak bilinen turkuaz, milli gücü ifade eder.',
-    },
-    {
       name: 'Turuncu',
       hex: '#F56600 · PANTONE 165 C',
       bg: 'var(--lojistik)',
       ink: '#fff',
-      text: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.: güven esası, dışa dönüklük ve olgunluk.',
+      text: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.: güven esası, dinamizm, dışa dönüklük ve olgunluk.',
     },
     {
-      name: 'Kırmızı',
-      hex: '#CE142B',
-      bg: 'var(--gumruk)',
+      name: 'Turkuaz',
+      hex: '#4ACCD4 · PANTONE 319 C',
+      bg: 'var(--turkuaz)',
+      ink: 'var(--ink)',
+      text: 'Markanın ortak denge rengi. Türk rengi olarak bilinen turkuaz, milli gücü ve sürekliliği ifade eder.',
+    },
+    {
+      name: 'Koyu / Siyah',
+      hex: '#0B2429 · PANTONE BLACK',
+      bg: 'var(--navy)',
       ink: '#fff',
-      text: 'Mundoimex Gümrük Müşavirliği A.Ş.: canlılık, denetim, kontrol, mücadele gücü, azim ve kararlılık.',
+      text: 'Kurumsal tipografi ve ana zemin rengi: ciddiyet, denge ve yere sağlam basan kurumsal güç.',
     },
   ],
 };
@@ -457,7 +447,7 @@ export const services = {
       title: 'Teklif Formu',
       text: 'Kara, hava, deniz, depolama ve gümrük hizmetleri için size özel teklifi hızlıca alın.',
       cta: 'Teklif iste',
-      tone: 'var(--gumruk)',
+      tone: 'var(--lojistik)',
       hover: '#ffffff',
       art: 'teklif',
     },

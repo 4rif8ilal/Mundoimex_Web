@@ -60,9 +60,6 @@
 .eyebrow--light {
   color: var(--turkuaz);
 }
-.eyebrow--red {
-  color: var(--gumruk);
-}
 .eyebrow--orange {
   color: #d45600;
 }
@@ -1113,7 +1110,7 @@
   transition: color var(--dur-2) var(--ease);
 }
 .hs-title.is-active .hs-title__num {
-  color: var(--gumruk);
+  color: #d45600;
 }
 .hs-title__text {
   position: relative;
@@ -1155,14 +1152,14 @@
   height: 100%;
   padding: clamp(24px, 3.5vw, 44px);
   background: linear-gradient(180deg, var(--white), #fbfdfd);
-  border-top: 4px solid var(--gumruk);
+  border-top: 4px solid var(--lojistik);
 }
 .hs-card__kicker {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   font-weight: 700;
-  color: var(--gumruk);
+  color: #d45600;
 }
 .hs-card h4 {
   margin: 6px 0 20px;
@@ -1240,8 +1237,8 @@
   height: 48px;
   margin-bottom: 8px;
   border-radius: 14px;
-  background: rgba(206, 20, 43, 0.09);
-  color: var(--gumruk);
+  background: rgba(245, 102, 0, 0.12);
+  color: #d45600;
 }
 .card__icon--orange {
   background: rgba(245, 102, 0, 0.12);
@@ -1780,6 +1777,9 @@
   .contact > .clist {
     grid-template-columns: 1fr 1fr;
     gap: 20px 32px;
+  }
+  .contact > .clist li:last-child {
+    grid-column: 1 / -1;
   }
 }
 

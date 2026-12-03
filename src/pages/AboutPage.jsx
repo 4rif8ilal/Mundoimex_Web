@@ -110,7 +110,7 @@ export function AboutPage() {
               ))}
             </ul>
             <div className="group-logos">
-              <h3 className="group-logos__title">Şirket logoları ve ünvanları</h3>
+              <h3 className="group-logos__title">Kurumsal logo ve ünvan</h3>
               <ul className="group-logos__list">
                 {company.groupCompanies.map((item) => (
                   <li key={item.service} className="group-logos__item">

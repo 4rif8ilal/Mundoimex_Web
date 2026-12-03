@@ -13,7 +13,6 @@ import { Icon } from './Icons.jsx';
 
 const tones = {
   turkuaz: 'var(--turkuaz)',
-  gumruk: 'var(--gumruk)',
   lojistik: 'var(--lojistik)',
 };
 

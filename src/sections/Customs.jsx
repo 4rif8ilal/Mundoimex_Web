@@ -117,7 +117,7 @@ export function Customs() {
         <div className="section__head section__head--row">
           <div>
             <Reveal className="section__logo">
-              <Wordmark service="gumruk" withTitle size={22} />
+              <Wordmark service="lojistik" withTitle size={22} />
             </Reveal>
             <Reveal as="h2" i={1} id="customs-title" className="h2">
               {customs.title}

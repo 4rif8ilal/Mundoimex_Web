@@ -7,14 +7,13 @@ arayüz modern kurumsal bir dille sıfırdan yeniden yazılmıştır. Tüm değe
 
 | Rol | Token | Değer |
 | --- | --- | --- |
-| Turkuaz (grup rengi, PANTONE 319 C) | `--turkuaz` | `#4ACCD4` |
+| Turkuaz (ortak renk, PANTONE 319 C) | `--turkuaz` | `#4ACCD4` |
 | Derin turkuaz (birincil düğme, bağlantı) | `--teal` | `#007F87` |
 | Lojistik / ana marka (turuncu, PANTONE 165 C) | `--lojistik` | `#F56600` |
-| Gümrük (kırmızı) | `--gumruk` | `#CE142B` |
 | Koyu zemin | `--navy` | `#06191D` |
 | Açık yüzeyler | `--surface`, `--line` | `#F3F8F8`, `#D8E4E6` |
 
-Gümrük bölümleri kırmızı, lojistik/depolama bölümleri turuncu vurgu kullanır; turkuaz ortak vurgudur.
+Tüm hizmet ve bilgi bölümleri kurumsal kimlikteki turuncu (`--lojistik`) ve turkuaz (`--turkuaz` / `--teal`) vurgularını kullanır.
 
 ## Tipografi
 
@@ -33,7 +32,7 @@ Tek aile: **Archivo Variable**. Başlıklar 750–800 ağırlık, sıkı harf ar
 | İletişim | Üst menüden açılan pencere (Google Haritalar gömülü) + sayfa altında alt bilgi |
 
 Pencereler `components/Modal.jsx` içindeki tek bir sağlayıcıdan yönetilir (Esc, dış tık, odak geri dönüşü).
-Formlar sunucusuz çalışır: gönderimde `info@mundoimex.com` adresine hazır `mailto:` açılır.
+Formlar sunucusuz çalışır: gönderimde `mundoimex@mundoimex.com` adresine hazır `mailto:` açılır.
 
 ## Çalıştırma
 

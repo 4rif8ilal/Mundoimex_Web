@@ -1,6 +1,6 @@
 # Mundoimex Kurumsal Web Sitesi
 
-**Mundoimex Global Lojistik ve Dış Ticaret A.Ş.** ile **Mundoimex Gümrük Müşavirliği A.Ş.** için React ve Vite ile sıfırdan geliştirilmiş, modern ve duyarlı (responsive) kurumsal web arayüzü.
+**Mundoimex Global Lojistik ve Dış Ticaret A.Ş.** için React ve Vite ile sıfırdan geliştirilmiş, modern ve duyarlı (responsive) kurumsal web arayüzü.
 
 - **Canlı Site (GitHub Pages):** https://yigit-cevik.github.io/Mundoimex_Web/
 - **Kaynak Depo:** https://github.com/yigit-cevik/Mundoimex_Web
@@ -15,11 +15,10 @@ Mundoimex’in **“Tam Zamanında”** ilkesi doğrultusunda tasarlanan bu aray
 
 - **Resmi Vektör Logo Sistemi:** Kurumsal kimlik kılavuzundan birebir çıkarılmış SVG Bézier vektör logoları (`Emblem`, `Wordmark`, `logoPaths.js`); ünvansız ana marka kullanımı ile `Open Sans Platin` ünvanlı şirket logolarını ve açık/koyu zemin kurallarını otomatik destekler.
 - **Kurumsal Renk Paleti:**
-  - **Turkuaz (`--turkuaz`):** `#4ACCD4` *(PANTONE 319 C — Grup ortak rengi)*
+  - **Turkuaz (`--turkuaz`):** `#4ACCD4` *(PANTONE 319 C)*
   - **Turuncu (`--lojistik`):** `#F56600` *(PANTONE 165 C — Mundoimex Global Lojistik ve Dış Ticaret A.Ş.)*
-  - **Kırmızı (`--gumruk`):** `#CE142B` *(Mundoimex Gümrük Müşavirliği A.Ş.)*
   - **Derin Turkuaz (`--teal`):** `#007F87` *(Birincil etkileşim ve bağlantı vurgusu)*
-- **Hızlı ve Sunucusuz Etkileşim:** Teklif ve kariyer formları harici bir arka uç gerektirmeden ziyaretçinin e-posta istemcisinde `info@mundoimex.com` adresine hazır mesaj oluşturur.
+- **Hızlı ve Sunucusuz Etkileşim:** Teklif ve kariyer formları harici bir arka uç gerektirmeden ziyaretçinin e-posta istemcisinde `mundoimex@mundoimex.com` adresine hazır mesaj oluşturur.
 
 ---
 
@@ -28,7 +27,7 @@ Mundoimex’in **“Tam Zamanında”** ilkesi doğrultusunda tasarlanan bu aray
 | Adres | İçerik |
 | --- | --- |
 | `/` | **Ana Sayfa:** Dönen ekinoks amblemli Hero ve 4 hızlı erişim aksiyonu, **Gümrük Çözümleri** (İthalat, İhracat, Askıya Alma, Danışmanlık sekmeleri), **Lojistik Çözümleri** (Kara, Hava, Deniz özel vektör kartları), **Depolama** (antrepo ve depo yönetimi) ve **Dijital Hizmetler** (E-Gümrük, Kariyer, Teklif) |
-| `/#/hakkimizda` | **Hakkımızda:** Temel göstergeler, kaydırma duyarlı etkileşimli **Tarihçe Zaman Çizgisi**, **Kalite Politikası**, **Logonun Hikâyesi**, Pantone renk kartelası ve **Şirket Logoları** |
+| `/#/hakkimizda` | **Hakkımızda:** Temel göstergeler, kaydırma duyarlı etkileşimli **Tarihçe Zaman Çizgisi**, **Kalite Politikası**, **Logonun Hikâyesi**, Pantone renk kartelası ve **Kurumsal Logo & Ünvan** |
 
 ### Açılır Pencereler (Modal)
 
@@ -103,4 +102,4 @@ npm run deploy
 
 ## Lisans ve İçerik
 
-Marka adı, kurumsal logolar, metinler ve görseller **Mundoimex Global Lojistik ve Dış Ticaret A.Ş.** ile **Mundoimex Gümrük Müşavirliği A.Ş.**’ye aittir.
+Marka adı, kurumsal logolar, metinler ve görseller **Mundoimex Global Lojistik ve Dış Ticaret A.Ş.**’ye aittir.

@@ -180,7 +180,7 @@ export function ContactContent() {
 }
 
 export function ContactList({ inverse = false }) {
-  const tel = `tel:+9${company.phone.replace(/\s/g, '')}`;
+  const tel = `tel:${company.phone.replace(/\s/g, '')}`;
   return (
     <ul className={`clist ${inverse ? 'clist--inverse' : ''}`}>
       <li>
@@ -188,13 +188,6 @@ export function ContactList({ inverse = false }) {
         <div>
           <span className="clist__k">Telefon</span>
           <a href={tel}>{company.phone}</a>
-        </div>
-      </li>
-      <li>
-        <Icon name="fax" />
-        <div>
-          <span className="clist__k">Faks</span>
-          <span>{company.fax}</span>
         </div>
       </li>
       <li>

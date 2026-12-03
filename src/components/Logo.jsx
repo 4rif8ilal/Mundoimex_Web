@@ -1,43 +1,24 @@
 import { EMBLEM_PATHS, SUBTITLE_PATHS, WORDMARK_PATHS } from './logoPaths.js';
 
 /*
- * Mundoimex kurumsal kimlik vektör logoları (resmi tasarım PDF'inden birebir).
- *
- * Hizmet / şirket varyantları (`service`):
- *  - 'lojistik' (varsayılan, ana marka): Turkuaz (#4ACCD4) + Turuncu (#F56600) — Mundoimex Global Lojistik ve Dış Ticaret A.Ş.
- *  - 'gumruk': Turkuaz (#4ACCD4) + Kırmızı (#CE142B) — Mundoimex Gümrük Müşavirliği A.Ş.
+ * Mundoimex Global Lojistik ve Dış Ticaret A.Ş. kurumsal kimlik vektör logosu
+ * (resmi tasarım PDF'inden birebir: Turkuaz #4ACCD4 + Turuncu #F56600).
  *
  * Zemin kuralları (`surface`, PDF s. 6–7):
  *  - 'auto': harfler `currentColor` (açık zeminde koyu, `.on-dark` zeminde beyaz), amblem kendi renklerinde
  *  - 'turkuaz': turkuaz zeminde üst yarım küre beyaz olur
- *  - 'accent': vurgu rengi (turuncu vb.) zemininde alt yarım küre ve X'in sol oku beyaz olur
+ *  - 'accent': vurgu rengi (turuncu) zemininde alt yarım küre ve X'in sol oku beyaz olur
  *  - 'mono-light': negatif tek renk beyaz
  *  - 'mono-dark': pozitif tek renk koyu
  */
 
-const SERVICE_ACCENT = {
-  lojistik: 'var(--lojistik)',
-  gumruk: 'var(--gumruk)',
-  grup: 'var(--lojistik)',
+const BRAND_LABEL = {
+  short: 'Mundoimex',
+  titled: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
 };
 
-const BRAND_LABELS = {
-  lojistik: {
-    short: 'Mundoimex',
-    titled: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
-  },
-  gumruk: {
-    short: 'Mundoimex',
-    titled: 'Mundoimex Gümrük Müşavirliği A.Ş.',
-  },
-  grup: {
-    short: 'Mundoimex',
-    titled: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
-  },
-};
-
-function resolveColors(service, surface) {
-  const accent = SERVICE_ACCENT[service] || SERVICE_ACCENT.lojistik;
+function resolveColors(surface) {
+  const accent = 'var(--lojistik)';
   if (surface === 'mono-light') {
     return { ink: '#ffffff', top: '#ffffff', bottom: '#ffffff', xLeft: '#ffffff' };
   }
@@ -56,8 +37,8 @@ function resolveColors(service, surface) {
 /**
  * Bağımsız küre amblemi. Merkezi tam (50, 50) noktasındadır; dönme animasyonlarında yalpalamaz.
  */
-export function Emblem({ size = 64, service = 'lojistik', surface = 'auto', spin = false, title, className = '' }) {
-  const colors = resolveColors(service, surface);
+export function Emblem({ size = 64, surface = 'auto', spin = false, title, className = '' }) {
+  const colors = resolveColors(surface);
   return (
     <svg
       viewBox={EMBLEM_PATHS.viewBox}
@@ -78,7 +59,6 @@ export function Emblem({ size = 64, service = 'lojistik', surface = 'auto', spin
  * `size`: ana logonun piksel yüksekliğidir (`withTitle` açıldığında ana logo boyu korunur, ünvan altına eklenir).
  */
 export function Wordmark({
-  service = 'lojistik',
   withTitle = false,
   surface = 'auto',
   size = 28,
@@ -86,14 +66,12 @@ export function Wordmark({
   className = '',
 }) {
   const base = WORDMARK_PATHS.mundoimex;
-  const subKey = service === 'gumruk' ? 'gumruk' : 'lojistik';
-  const sub = withTitle ? SUBTITLE_PATHS[subKey] : null;
+  const sub = withTitle ? SUBTITLE_PATHS.lojistik : null;
   const viewH = sub ? sub.titledHeight : base.height;
   const heightRatio = viewH / base.height;
   const cssHeight = typeof size === 'number' ? `${+(size * heightRatio).toFixed(2)}px` : `calc(${size} * ${heightRatio.toFixed(4)})`;
-  const colors = resolveColors(service, surface);
-  const meta = BRAND_LABELS[service] || BRAND_LABELS.lojistik;
-  const ariaLabel = label || (withTitle ? meta.titled : meta.short);
+  const colors = resolveColors(surface);
+  const ariaLabel = label || (withTitle ? BRAND_LABEL.titled : BRAND_LABEL.short);
 
   return (
     <span className={`wordmark ${withTitle ? 'wordmark--titled' : ''} ${className}`.trim()} role="img" aria-label={ariaLabel}>

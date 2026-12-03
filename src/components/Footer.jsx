@@ -42,7 +42,7 @@ export function Footer() {
       </div>
       <div className="wrap footer__bar">
         <span>
-          © {new Date().getFullYear()} {company.legal} · {company.customsLegal}
+          © {new Date().getFullYear()} {company.legal}
         </span>
         <span>Tüm hakları saklıdır.</span>
       </div>

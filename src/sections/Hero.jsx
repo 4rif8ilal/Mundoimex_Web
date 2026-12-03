@@ -30,7 +30,7 @@ export function Hero() {
               Teklif formu
               <Icon name="arrowRight" size={18} />
             </button>
-            <a className="btn btn--ghost" href={`tel:+9${company.phone.replace(/\s/g, '')}`}>
+            <a className="btn btn--ghost" href={`tel:${company.phone.replace(/\s/g, '')}`}>
               <Icon name="phone" size={18} />
               {company.phone}
             </a>
@@ -51,7 +51,7 @@ export function Hero() {
             </button>
           </li>
           <li>
-            <a className="quick__item" href={`tel:+9${company.phone.replace(/\s/g, '')}`}>
+            <a className="quick__item" href={`tel:${company.phone.replace(/\s/g, '')}`}>
               <Icon name="phone" size={20} />
               <span className="quick__k">Telefon</span>
               <strong>{company.phone}</strong>
@@ -68,7 +68,7 @@ export function Hero() {
             <button className="quick__item" onClick={() => open('iletisim')}>
               <Icon name="pin" size={20} />
               <span className="quick__k">Adres</span>
-              <strong>Esenyurt, İstanbul: haritada aç</strong>
+              <strong>Bakırköy, İstanbul: haritada aç</strong>
             </button>
           </li>
         </ul>

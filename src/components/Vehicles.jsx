@@ -112,7 +112,7 @@ export function PlaneArt() {
   );
 }
 
-const containerColors = ['#f56600', '#007f87', '#ce142b', '#4accd4', '#fff', '#0b2a30', '#f56600', '#ce142b'];
+const containerColors = ['#f56600', '#007f87', '#4accd4', '#f56600', '#fff', '#0b2a30', '#f56600', '#007f87'];
 
 export function ShipArt() {
   const rows = [0, 1, 2];
@@ -160,7 +160,7 @@ export function ShipArt() {
       {/* gövde */}
       <path d="M26 120h316l-26 44H62z" fill="#0b2a30" />
       <path d="M32 130h304l-6 10H38z" fill="#12383f" opacity=".7" />
-      <path d="M52 152h270l-8 12H62z" fill="#ce142b" />
+      <path d="M52 152h270l-8 12H62z" fill="#f56600" />
       <path d="M342 120l14-8-6 20z" fill="#0b2a30" />
 
       {/* dalga */}
