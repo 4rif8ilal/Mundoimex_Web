@@ -488,25 +488,30 @@
 .orbit__chip .icon {
   color: var(--turkuaz);
 }
-/* Üç kutucuk logonun etrafında 120° arayla, eşkenar üçgen düzeninde */
+/* Dört kutucuk logonun etrafında 90° arayla, köşegenlerde (kare düzen) */
 .orbit {
   --r: 47%;
+  --k: calc(var(--r) * 0.7071);
 }
 .orbit__chip {
   transform: translate(-50%, -50%);
   white-space: nowrap;
 }
 .orbit__chip--a {
-  left: 50%;
-  top: calc(50% - var(--r));
+  left: calc(50% - var(--k));
+  top: calc(50% - var(--k));
 }
 .orbit__chip--b {
-  left: calc(50% - var(--r) * 0.866);
-  top: calc(50% + var(--r) * 0.5);
+  left: calc(50% + var(--k));
+  top: calc(50% - var(--k));
 }
 .orbit__chip--c {
-  left: calc(50% + var(--r) * 0.866);
-  top: calc(50% + var(--r) * 0.5);
+  left: calc(50% + var(--k));
+  top: calc(50% + var(--k));
+}
+.orbit__chip--d {
+  left: calc(50% - var(--k));
+  top: calc(50% + var(--k));
 }
 @media (max-width: 520px) {
   .orbit {

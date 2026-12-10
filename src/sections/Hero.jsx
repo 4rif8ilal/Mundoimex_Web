@@ -8,6 +8,7 @@ const transportChips = [
   { icon: 'truck', label: 'Kara' },
   { icon: 'plane', label: 'Hava' },
   { icon: 'ship', label: 'Deniz' },
+  { icon: 'stamp', label: 'Gümrük' },
 ];
 
 export function Hero() {

@@ -4,11 +4,11 @@ import { Icon } from './Icons.jsx';
 /**
  * Logonun yörünge görseli: dönen amblem, iki elips yörünge ve yörüngede etiketler.
  * `chips`: [{ icon, label, at?: [x, y] }].
- *  - `at` yoksa ilk üç etiket eşkenar üçgen düzeninde yerleşir (simetrik).
+ *  - `at` yoksa ilk dört etiket köşegenlerde kare düzende yerleşir (simetrik).
  *  - `at` varsa etiket, görselin kutusunda %x / %y konumuna konur (serbest yerleşim).
  */
 export function Orbit({ chips = [] }) {
-  const slots = ['a', 'b', 'c'];
+  const slots = ['a', 'b', 'c', 'd'];
   return (
     <div className="orbit" aria-hidden="true">
       <svg className="orbit__ring orbit__ring--a" viewBox="0 0 400 400">
