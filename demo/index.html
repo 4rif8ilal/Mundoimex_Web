@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Mundoimex · Revizyon demoları</title>
+  <link rel="icon" type="image/png" href="/Mundoimex_Web/favicon.png" />
+  <style>
+    :root {
+      --navy: #0b2429;
+      --ink: #0b2429;
+      --ink-2: #4b6166;
+      --line: #dbe6e8;
+      --teal: #007f87;
+      --turkuaz: #4accd4;
+      --orange: #f56600;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      font-family: 'Archivo', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      color: var(--ink);
+      background: #f4f8f8;
+      line-height: 1.5;
+    }
+    header {
+      background:
+        radial-gradient(700px 360px at 85% 0%, rgba(0, 127, 135, 0.45), transparent 65%),
+        var(--navy);
+      color: #fff;
+      padding: 64px 24px 72px;
+    }
+    .wrap { max-width: 1080px; margin-inline: auto; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--turkuaz);
+    }
+    .eyebrow::before { content: ''; width: 22px; height: 2px; background: currentColor; }
+    h1 { margin-top: 16px; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; letter-spacing: -0.025em; }
+    header p { margin-top: 16px; max-width: 60ch; color: rgba(255, 255, 255, 0.78); font-size: 1.0625rem; }
+    main { padding: 0 24px 72px; }
+    .grid {
+      display: grid; gap: 16px; margin-top: -36px;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 600px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1000px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+    .demo {
+      display: flex; flex-direction: column; gap: 10px;
+      padding: 24px; background: #fff; border: 1px solid var(--line);
+      border-top: 4px solid var(--orange); border-radius: 16px;
+      color: inherit; text-decoration: none;
+      box-shadow: 0 10px 30px rgba(6, 25, 29, 0.08);
+      transition: transform 160ms ease-out, box-shadow 160ms ease-out;
+    }
+    .demo:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(6, 25, 29, 0.14); }
+    .demo:focus-visible { outline: 3px solid var(--turkuaz); outline-offset: 3px; }
+    .demo--all { border-top-color: var(--turkuaz); }
+    .num { font-size: 0.8125rem; font-weight: 750; letter-spacing: 0.14em; color: var(--ink-2); }
+    .demo h2 { font-size: 1.25rem; letter-spacing: -0.015em; line-height: 1.25; }
+    .demo ul { padding-left: 18px; color: var(--ink-2); font-size: 0.9375rem; display: grid; gap: 4px; }
+    .go {
+      margin-top: auto; padding-top: 12px; font-weight: 700; color: var(--teal);
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .note { margin-top: 32px; color: var(--ink-2); font-size: 0.9375rem; }
+    .note a { color: var(--teal); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="eyebrow">Revizyon demoları</span>
+      <h1>Dört sürümü yan yana inceleyin</h1>
+      <p>Her kart sitenin ayrı bir sürümünü açar. Karşılaştırmak için sürümleri yeni sekmede açabilirsiniz.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="grid">
+        <a class="demo" href="1-metin/">
+          <span class="num">01</span>
+          <h2>Metin düzenlemeleri</h2>
+          <ul>
+            <li>Yeni üst başlık ve “Yükünüz için konuşalım.”</li>
+            <li>Teşvik ve Transit sekmeleri</li>
+            <li>Multimodal taşımacılık kartı</li>
+          </ul>
+          <span class="go">Demoyu aç →</span>
+        </a>
+        <a class="demo" href="2-gumruk-etiketi/">
+          <span class="num">02</span>
+          <h2>Gümrük etiketi + metin</h2>
+          <ul>
+            <li>1. sürümdeki tüm metin düzenlemeleri</li>
+            <li>Logonun etrafında Kara, Hava, Deniz ve Gümrük</li>
+          </ul>
+          <span class="go">Demoyu aç →</span>
+        </a>
+        <a class="demo" href="3-navbar/">
+          <span class="num">03</span>
+          <h2>Menü + metin</h2>
+          <ul>
+            <li>1. sürümdeki tüm metin düzenlemeleri</li>
+            <li>Hizmetler tek “Hizmetlerimiz” menüsünde</li>
+            <li>Bilgi kartlarında hover efekti yok</li>
+          </ul>
+          <span class="go">Demoyu aç →</span>
+        </a>
+        <a class="demo demo--all" href="4-hepsi/">
+          <span class="num">04</span>
+          <h2>Hepsi bir arada</h2>
+          <ul>
+            <li>Metin düzenlemeleri</li>
+            <li>Gümrük etiketi</li>
+            <li>Hizmetlerimiz menüsü ve sade kartlar</li>
+          </ul>
+          <span class="go">Demoyu aç →</span>
+        </a>
+      </div>
+      <p class="note">Şu anki yayındaki site: <a href="https://yigit-cevik.github.io/Mundoimex_Web/">yigit-cevik.github.io/Mundoimex_Web</a></p>
+    </div>
+  </main>
+</body>
+</html>
