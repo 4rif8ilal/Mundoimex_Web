@@ -26,7 +26,7 @@ Mundoimex’in **“Tam Zamanında”** ilkesi doğrultusunda tasarlanan bu aray
 
 | Adres | İçerik |
 | --- | --- |
-| `/` | **Ana Sayfa:** Dönen ekinoks amblemli Hero ve 4 hızlı erişim aksiyonu, **Gümrük Çözümleri** (İthalat, İhracat, Askıya Alma, Danışmanlık sekmeleri), **Lojistik Çözümleri** (Kara, Hava, Deniz özel vektör kartları), **Depolama** (antrepo ve depo yönetimi) ve **Dijital Hizmetler** (E-Gümrük, Kariyer, Teklif) |
+| `/` | **Ana Sayfa:** Dönen ekinoks amblemli Hero ve 4 hızlı erişim aksiyonu, **Gümrük Çözümleri** (İthalat, İhracat, Transit, Teşvik, Danışmanlık sekmeleri), **Lojistik Çözümleri** (Kara, Hava, Deniz, Multimodal özel vektör kartları), **Depolama** (antrepo ve depo yönetimi) ve **Dijital Hizmetler** (E-Gümrük, Kariyer, Teklif) |
 | `/#/hakkimizda` | **Hakkımızda:** Temel göstergeler, kaydırma duyarlı etkileşimli **Tarihçe Zaman Çizgisi**, **Kalite Politikası**, **Logonun Hikâyesi**, Pantone renk kartelası ve **Kurumsal Logo & Ünvan** |
 
 ### Açılır Pencereler (Modal)

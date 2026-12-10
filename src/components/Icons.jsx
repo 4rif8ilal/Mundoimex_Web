@@ -24,6 +24,13 @@ const paths = {
   ship: <><path d="M3 13h18l-2.5 5h-13z" /><path d="M6 13V9h4v4M12 13V9h4v4M9 9V6h4v3" /><path d="M3 21c1.5 0 1.5-1 3-1s1.5 1 3 1 1.5-1 3-1 1.5 1 3 1 1.5-1 3-1 1.5 1 3 1" /></>,
   user: <><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0 1 16 0" /></>,
   clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>,
+  search: <><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5L21 21M8 10.5l2 2 3.5-3.5" /></>,
+  file: <><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z" /><path d="M14 3v5h5M8.5 12.5h7M8.5 16h5" /></>,
+  track: <><path d="M3 12h3l2.5-6 4 12 2.5-6H21" /></>,
+  badge: <><circle cx="12" cy="9" r="6" /><path d="M9.5 9l1.8 1.8L14.8 7.3M8.5 14l-1.5 7 5-2.5 5 2.5-1.5-7" /></>,
+  route: <><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="6" r="2.5" /><path d="M8.5 18H16a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h7.5" /></>,
+  barrier: <><path d="M4 21V9M4 11h17v4H4" /><path d="M8 11l-3 4M13 11l-4 4M18 11l-4 4M21 13l-2 2" /><circle cx="4" cy="6.5" r="2" /></>,
+  network: <><circle cx="12" cy="5" r="2.5" /><circle cx="5" cy="19" r="2.5" /><circle cx="19" cy="19" r="2.5" /><circle cx="12" cy="13" r="2" /><path d="M12 7.5V11M10.4 14.3L6.8 17.4M13.6 14.3l3.6 3.1" /></>,
 };
 
 export function Icon({ name, size = 22, className = '' }) {

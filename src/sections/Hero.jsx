@@ -26,6 +26,7 @@ export function Hero() {
             {hero.text}
           </Reveal>
           <Reveal i={3} className="hero__actions">
+            <p className="hero__cta-note">{hero.ctaNote}</p>
             <button className="btn btn--primary" onClick={() => open('teklif')}>
               Teklif formu
               <Icon name="arrowRight" size={18} />

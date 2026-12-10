@@ -37,7 +37,8 @@ export const nav = [
 ];
 
 export const hero = {
-  eyebrow: 'Global Lojistik ve Dış Ticaret',
+  eyebrow: 'Global Lojistik – Dış Ticaret – Gümrük Danışmanlığı',
+  ctaNote: 'Yükünüz için konuşalım.',
   title: 'Gümrükte ve yolda, tam zamanında.',
   text: 'Kara, hava ve deniz taşımacılığı ile gümrüklü antrepo hizmetlerini; ithalat, ihracat ve danışmanlık süreçleriyle tek çatı altında, uçtan uca yönetiyoruz.',
 };
@@ -166,7 +167,8 @@ export const customs = {
   tabs: [
     { id: 'ithalat', label: 'İthalat' },
     { id: 'ihracat', label: 'İhracat' },
-    { id: 'askiya', label: 'Askıya alma' },
+    { id: 'transit', label: 'Transit' },
+    { id: 'tesvik', label: 'Teşvik' },
     { id: 'danismanlik', label: 'Danışmanlık' },
   ],
 };
@@ -274,31 +276,60 @@ export const danismanlik = {
   ],
 };
 
-export const askiya = {
-  title: 'Askıya alma düzenlemeleri',
-  lead: 'Mundoimex olarak askıya alma işlemlerinde sizin çözüm ortağınız olarak hizmet veriyoruz.',
+export const transit = {
+  title: 'Transit işlemleri',
+  lead: 'Transit yüklerinizin evrak, gümrük ve taşıma süreçlerini çıkış noktasından varış noktasına kadar planlıyor ve takip ediyoruz.',
   cards: [
     {
-      icon: 'pause',
-      title: 'Askıya alma',
-      text: 'Türkiye ve AB’de üretimi bulunmayan ürünler için askıya alma uygulanır.',
+      icon: 'route',
+      title: 'Güzergâh planlama',
+      text: 'Taşıma rotasını ve geçiş noktalarını yükünüze göre planlıyoruz.',
     },
     {
-      icon: 'quota',
-      title: 'Tarife kontenjanı (kota)',
-      text: 'AB ve Türkiye’de üretimi bulunan ancak yetersiz olan ürünler için tarife kontenjanı (kota) uygulanır.',
+      icon: 'file',
+      title: 'Evrak hazırlığı',
+      text: 'Transit taşımaya ilişkin belgelerin hazırlanmasına destek oluyoruz.',
     },
     {
-      icon: 'globe',
-      title: 'Geçerlilik alanı',
-      text: 'Yürürlüğe giren askıya alma ve kota düzenlemeleri tüm AB üyeleri ve Türkiye için geçerlidir.',
+      icon: 'barrier',
+      title: 'Gümrük ve sınır takibi',
+      text: 'Gümrük işlemlerini ve sınır geçiş aşamalarını takip ediyoruz.',
     },
     {
-      icon: 'ban',
-      title: 'Kapsam dışı ürünler',
-      text: 'Bitmiş veya nihai ürünler ile perakende satış amacı taşıyan ürünler askıya alma rejimine konu edilemez.',
+      icon: 'network',
+      title: 'Süreç koordinasyonu',
+      text: 'Taşıyıcılar ve iş ortaklarıyla koordinasyonu varışa kadar sürdürüyoruz.',
     },
   ],
+  cta: 'Transit yükünüzün güzergâhını ve süreçlerini birlikte planlayalım.',
+};
+
+export const tesvik = {
+  title: 'Teşvik danışmanlığı',
+  lead: 'Yatırım planınıza uygun teşviklerin belirlenmesi, başvuru dosyasının hazırlanması ve süreçlerin takibi için danışmanlık sunuyoruz.',
+  cards: [
+    {
+      icon: 'search',
+      title: 'Uygunluk analizi',
+      text: 'Yatırım planınıza uygun teşvikleri belirliyoruz.',
+    },
+    {
+      icon: 'file',
+      title: 'Başvuru hazırlığı',
+      text: 'Gerekli bilgi ve belgeleri başvuruya hazırlıyoruz.',
+    },
+    {
+      icon: 'track',
+      title: 'Süreç takibi',
+      text: 'Başvurunun değerlendirme ve belge süreçlerini takip ediyoruz.',
+    },
+    {
+      icon: 'badge',
+      title: 'Uygulama desteği',
+      text: 'Teşvik belgesine bağlı işlemlerde danışmanlık sunuyoruz.',
+    },
+  ],
+  cta: 'Yatırımınız için uygun teşvikleri birlikte değerlendirelim.',
 };
 
 /* ---------- Lojistik çözümleri ---------- */
@@ -331,6 +362,14 @@ export const logistics = {
       art: 'deniz',
       text: 'Deniz taşımacılığı dünya ticaretinin öncü taşıma türüdür ve hacmi teknolojiyle birlikte büyümeye devam etmektedir. Ülkemizin coğrafi konumunun ve Marmara Bölgesi’ndeki limanların sağladığı avantajları yakından takip ediyor, değerli müşterilerimize sunuyoruz.',
       points: ['Marmara limanları avantajı', 'Üç tarafı denizlerle çevrili coğrafya', 'Dünya ticaretinin öncü modu'],
+    },
+    {
+      code: '04',
+      label: 'MULTIMODAL',
+      title: 'Multimodal taşımacılık',
+      art: 'multimodal',
+      text: 'Yükünüzün ihtiyaçlarına göre kara, deniz ve hava taşımacılığını bir araya getiriyor; güzergâh, süre ve maliyet dengesini gözeterek süreci baştan sona koordine ediyoruz.',
+      points: ['Farklı taşıma modlarının entegrasyonu', 'Güzergâha uygun planlama', 'Uçtan uca operasyon takibi'],
     },
   ],
 };
@@ -458,9 +497,11 @@ export const quoteServices = [
   'Kara taşımacılığı',
   'Hava taşımacılığı',
   'Deniz taşımacılığı',
+  'Multimodal taşımacılık',
   'Depo ve gümrüklü antrepo',
   'İthalat işlemleri',
   'İhracat işlemleri',
-  'Askıya alma',
+  'Transit işlemleri',
+  'Teşvik danışmanlığı',
   'Danışmanlık',
 ];

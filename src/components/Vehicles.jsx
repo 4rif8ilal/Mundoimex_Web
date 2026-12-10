@@ -177,4 +177,77 @@ export function ShipArt() {
   );
 }
 
-export const vehicleArt = { kara: <TruckArt />, hava: <PlaneArt />, deniz: <ShipArt /> };
+/* Multimodal: denizden gelen konteyner liman vincinde tıra aktarılır; hava hattı aynı rotaya bağlanır. */
+export function MultimodalArt() {
+  const deck = ['#f56600', '#007f87', '#4accd4', '#0b2a30', '#f56600'];
+  return (
+    <svg {...common}>
+      {/* rota: gemi → uçak → tır */}
+      <path d="M78 92C110 30 200 22 262 40" stroke="#0b2a30" strokeOpacity=".35" strokeWidth="2" strokeDasharray="3 7" fill="none" strokeLinecap="round" />
+      <path d="M300 54c30 22 34 50 22 70" stroke="#0b2a30" strokeOpacity=".35" strokeWidth="2" strokeDasharray="3 7" fill="none" strokeLinecap="round" />
+      <g fill="#f56600">
+        <circle cx="78" cy="92" r="4.5" />
+        <circle cx="322" cy="124" r="4.5" />
+      </g>
+
+      {/* uçak */}
+      <g transform="translate(262 28) rotate(-8)">
+        <path d="M0 14c0-4 3-6 8-6h44c12 0 20 3 24 7-4 4-12 7-24 7H8c-5 0-8-3-8-8z" fill="#fff" stroke="#0b2a30" strokeOpacity=".15" />
+        <path d="M4 10L-4 -6h9l12 16z" fill="#f56600" />
+        <path d="M34 18l-16 18h9l23-18z" fill="#d3e2e5" />
+        <path d="M66 13c3 0 6 1 8 3-3 2-6 2-10 2z" fill="#0b2a30" />
+        <path d="M12 18h50" stroke="#4accd4" strokeWidth="2.5" strokeLinecap="round" />
+      </g>
+
+      {/* deniz */}
+      <rect x="-600" y="150" width="784" height="60" fill="#4accd4" opacity=".85" />
+      <rect x="-600" y="182" width="784" height="28" fill="#007f87" />
+      <path d="M0 160c15 0 15 6 30 6s15-6 30-6 15 6 30 6 15-6 30-6 15 6 30 6 15-6 30-6v44H0z" fill="#4accd4" opacity=".6" />
+
+      {/* rıhtım ve yol */}
+      <rect x="184" y="146" width="776" height="64" fill="#dbe6e8" />
+      <rect x="184" y="146" width="776" height="6" fill="#0b2a30" opacity=".2" />
+      <path d="M196 188h764" stroke="#fff" strokeWidth="3" strokeDasharray="18 14" opacity=".9" />
+
+      {/* gemi */}
+      {deck.map((c, i) => (
+        <rect key={i} x={52 + i * 20} y="111" width="18" height="13" rx="1.5" fill={c} stroke="#0b2a30" strokeOpacity=".25" />
+      ))}
+      {deck.slice(0, 3).map((c, i) => (
+        <rect key={`u${i}`} x={72 + i * 20} y="97" width="18" height="13" rx="1.5" fill={deck[(i + 2) % deck.length]} stroke="#0b2a30" strokeOpacity=".25" />
+      ))}
+      <rect x="22" y="96" width="24" height="28" rx="2" fill="#fff" />
+      <path d="M25 102h18v6H25z" fill="#0b2a30" opacity=".75" />
+      <rect x="30" y="84" width="6" height="12" fill="#f56600" />
+      <path d="M12 124h158l-18 28H30z" fill="#0b2a30" />
+      <path d="M24 144h134l-6 8H30z" fill="#f56600" />
+
+      {/* liman vinci */}
+      <g fill="#0b2a30">
+        <rect x="196" y="74" width="6" height="74" />
+        <rect x="222" y="74" width="6" height="74" />
+        <rect x="192" y="110" width="40" height="5" />
+      </g>
+      <path d="M126 70h118" stroke="#f56600" strokeWidth="7" strokeLinecap="round" />
+      <path d="M199 70l13-16 13 16" stroke="#f56600" strokeWidth="4" fill="none" strokeLinejoin="round" />
+      <path d="M160 70v14" stroke="#0b2a30" strokeWidth="1.6" />
+      <rect x="150" y="84" width="20" height="12" rx="1.5" fill="#4accd4" stroke="#0b2a30" strokeOpacity=".3" />
+
+      {/* tır */}
+      <rect x="242" y="118" width="70" height="34" rx="3" fill="#f56600" />
+      <g stroke="#cc5500" strokeWidth="2">
+        {Array.from({ length: 6 }, (_, i) => (
+          <path key={i} d={`M${252 + i * 10} 122v26`} />
+        ))}
+      </g>
+      <path d="M314 152v-26q0-6 6-6h12q5 0 8 4l8 12q2 3 2 6v10z" fill="#0b2a30" />
+      <path d="M322 124h10l7 10h-17z" fill="#d9ecef" />
+      <rect x="238" y="150" width="114" height="6" rx="2" fill="#0b2429" />
+      <Wheel cx="258" cy="158" r="9" />
+      <Wheel cx="282" cy="158" r="9" />
+      <Wheel cx="334" cy="158" r="9" />
+    </svg>
+  );
+}
+
+export const vehicleArt = { kara: <TruckArt />, hava: <PlaneArt />, deniz: <ShipArt />, multimodal: <MultimodalArt /> };

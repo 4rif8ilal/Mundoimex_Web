@@ -422,8 +422,22 @@
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 12px;
   margin-top: 36px;
+}
+.hero__cta-note {
+  margin-right: 8px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #fff;
+}
+@media (max-width: 559px) {
+  .hero__cta-note {
+    flex-basis: 100%;
+    margin-right: 0;
+  }
 }
 
 .orbit {
@@ -1183,7 +1197,7 @@
   color: var(--teal);
 }
 
-/* Bilgi kutuları (askıya alma, depolama) */
+/* Bilgi kutuları (transit, teşvik, depolama) */
 .cards {
   display: grid;
   gap: 16px;
@@ -1270,10 +1284,15 @@
   display: grid;
   gap: 20px;
 }
-@media (min-width: 900px) {
+@media (min-width: 720px) {
   .showcase-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     align-items: stretch;
+  }
+}
+@media (min-width: 1280px) {
+  .showcase-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 .showcase {

@@ -9,9 +9,10 @@ import {
   TextStaggerHover,
 } from '../components/HoverSlider.jsx';
 import { useModal } from '../components/Modal.jsx';
-import { askiya, customs, danismanlik, ihracat, ithalat } from '../data/content.js';
+import { customs, danismanlik, ihracat, ithalat, tesvik, transit } from '../data/content.js';
 
 const groupsByTab = { ithalat, ihracat, danismanlik };
+const cardsByTab = { transit, tesvik };
 
 function GroupedItems({ data, id }) {
   // Tek gruplu hizmetlerde (danışmanlık) başlık listesi ve hover geçişi anlamsız; tek kart gösterilir.
@@ -78,16 +79,17 @@ function GroupedItems({ data, id }) {
   );
 }
 
-function Askiya() {
+// Kart düzenli sekmeler (Transit, Teşvik): kısa not, dört ikonlu kart ve teklif çağrısı.
+function CardTab({ data }) {
   const { open } = useModal();
   return (
     <div className="askiya">
       <div className="hs__intro">
-        <h3 className="h3">{askiya.title}</h3>
-        <p className="muted">{askiya.lead}</p>
+        <h3 className="h3">{data.title}</h3>
+        <p className="muted">{data.lead}</p>
       </div>
       <ul className="cards cards--4">
-        {askiya.cards.map((c) => (
+        {data.cards.map((c) => (
           <li className="card" key={c.title}>
             <span className="card__icon">
               <Icon name={c.icon} />
@@ -98,7 +100,7 @@ function Askiya() {
         ))}
       </ul>
       <div className="askiya__cta">
-        <p>Ürününüz askıya alma veya kota kapsamında mı? Birlikte değerlendirelim.</p>
+        <p>{data.cta}</p>
         <button className="btn btn--primary" onClick={() => open('teklif')}>
           Bilgi ve teklif alın
           <Icon name="arrowRight" size={18} />
@@ -146,7 +148,7 @@ export function Customs() {
           </div>
 
           <div className="customs__panel" id="customs-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} key={tab}>
-            {tab === 'askiya' ? <Askiya /> : <GroupedItems data={groupsByTab[tab]} id={tab} />}
+            {cardsByTab[tab] ? <CardTab data={cardsByTab[tab]} /> : <GroupedItems data={groupsByTab[tab]} id={tab} />}
           </div>
         </Reveal>
       </div>
