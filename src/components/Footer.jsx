@@ -22,7 +22,7 @@ export function Footer() {
         <div>
           <h2 className="footer__h">Bağlantılar</h2>
           <ul className="footer__links">
-            {nav.map((item) => (
+            {nav.flatMap((item) => item.children ?? [item]).map((item) => (
               <li key={item.label}>
                 {item.modal ? (
                   <button onClick={() => open(item.modal)}>{item.label}</button>

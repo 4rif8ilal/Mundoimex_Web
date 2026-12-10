@@ -28,10 +28,15 @@ export const company = {
 };
 
 export const nav = [
-  { label: 'Gümrük Çözümleri', href: '#gumruk' },
-  { label: 'Lojistik Çözümleri', href: '#lojistik' },
-  { label: 'Depolama', href: '#depolama' },
-  { label: 'E-Gümrük', href: '#e-gumruk' },
+  {
+    label: 'Hizmetlerimiz',
+    children: [
+      { label: 'Gümrük Çözümleri', href: '#gumruk' },
+      { label: 'Lojistik Çözümleri', href: '#lojistik' },
+      { label: 'Depolama', href: '#depolama' },
+      { label: 'E-Gümrük', href: '#e-gumruk' },
+    ],
+  },
   { label: 'Kariyer', modal: 'kariyer' },
   { label: 'Hakkımızda', href: '#/hakkimizda' },
 ];
