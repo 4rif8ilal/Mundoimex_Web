@@ -4,6 +4,7 @@
 
 - **Canlı Site (GitHub Pages):** https://yigit-cevik.github.io/Mundoimex_Web/
 - **Kaynak Depo:** https://github.com/yigit-cevik/Mundoimex_Web
+- **Revizyon Demoları (4 sürüm):** https://4rif8ilal.github.io/Mundoimex_Web/demo/
 
 ---
 
