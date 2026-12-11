@@ -60,6 +60,11 @@
 .eyebrow--light {
   color: var(--turkuaz);
 }
+.hero__eyebrow {
+  font-stretch: 125%;
+  font-size: clamp(0.875rem, 1.05vw, 1rem);
+  letter-spacing: 0.16em;
+}
 .hero__eyebrow::before {
   display: none;
 }
@@ -519,6 +524,14 @@
   font-weight: 780;
   text-wrap: balance;
 }
+.hero__sub {
+  margin-top: 28px;
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  font-weight: 720;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink-inverse-2);
+}
 .hero__lead {
   margin-top: 24px;
   max-width: 56ch;
@@ -541,6 +554,8 @@
 }
 
 .orbit {
+  --r: 47%;
+  --k: calc(var(--r) * 0.7071);
   position: relative;
   width: min(100%, 460px);
   aspect-ratio: 1;
@@ -570,6 +585,55 @@
 .orbit__core .emblem {
   width: 82%;
   height: auto;
+}
+.orbit__chip {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: max-content;
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 650;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+.orbit__chip .icon {
+  flex: none;
+  color: var(--turkuaz);
+}
+.orbit__chip--a {
+  left: calc(50% - var(--k));
+  top: calc(50% - var(--k));
+}
+.orbit__chip--b {
+  left: calc(50% + var(--k));
+  top: calc(50% - var(--k));
+}
+.orbit__chip--c {
+  left: calc(50% + var(--k));
+  top: calc(50% + var(--k));
+}
+.orbit__chip--d {
+  left: calc(50% - var(--k));
+  top: calc(50% + var(--k));
+}
+@media (max-width: 640px) {
+  .orbit__chip {
+    gap: 6px;
+    padding: 7px 12px;
+    font-size: 0.8125rem;
+  }
+}
+@media (max-width: 520px) {
+  .orbit {
+    --r: 40%;
+  }
 }
 
 .stats {

@@ -4,6 +4,13 @@ import { Icon } from '../components/Icons.jsx';
 import { useModal } from '../components/Modal.jsx';
 import { company, hero } from '../data/content.js';
 
+const transportChips = [
+  { icon: 'truck', label: 'Kara' },
+  { icon: 'plane', label: 'Hava' },
+  { icon: 'ship', label: 'Deniz' },
+  { icon: 'stamp', label: 'Gümrük' },
+];
+
 export function Hero() {
   const { open } = useModal();
   return (
@@ -11,12 +18,12 @@ export function Hero() {
       <div className="wrap hero__grid">
         <div className="hero__copy">
           <Reveal as="p" className="eyebrow eyebrow--light hero__eyebrow">
-            – {hero.eyebrow}
+            {hero.eyebrow}
           </Reveal>
           <Reveal as="h1" i={1} id="hero-title" className="hero__title">
             {hero.title}
           </Reveal>
-          <Reveal as="p" i={2} className="lead hero__lead">
+          <Reveal as="p" i={2} className="hero__sub">
             {hero.text}
           </Reveal>
           <Reveal i={3} className="hero__actions">
@@ -31,7 +38,7 @@ export function Hero() {
           </Reveal>
         </div>
         <Reveal i={2} className="hero__visual">
-          <Orbit />
+          <Orbit chips={transportChips} />
         </Reveal>
       </div>
 

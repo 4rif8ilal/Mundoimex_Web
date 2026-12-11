@@ -1,7 +1,12 @@
 import { Emblem } from './Logo.jsx';
+import { Icon } from './Icons.jsx';
 
-/** Logonun yörünge görseli: dönen kurumsal amblem ve iki elips yörünge halkası. */
-export function Orbit() {
+/**
+ * Logonun yörünge görseli: dönen kurumsal amblem, iki elips yörünge ve isteğe bağlı köşe etiketleri.
+ * `chips` verilmezse (ör. Hakkımızda) yalnızca dönen amblem ve yörünge halkaları gösterilir.
+ */
+export function Orbit({ chips = [] }) {
+  const slots = ['a', 'b', 'c', 'd'];
   return (
     <div className="orbit" aria-hidden="true">
       <svg className="orbit__ring orbit__ring--a" viewBox="0 0 400 400">
@@ -33,6 +38,11 @@ export function Orbit() {
       <div className="orbit__core">
         <Emblem size={320} spin />
       </div>
+      {chips.map((c, n) => (
+        <span key={c.label} className={`orbit__chip orbit__chip--${slots[n]}`}>
+          <Icon name={c.icon} size={18} /> {c.label}
+        </span>
+      ))}
     </div>
   );
 }
