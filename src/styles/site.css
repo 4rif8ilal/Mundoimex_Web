@@ -1161,7 +1161,7 @@
   background: var(--navy);
   color: #fff;
 }
-/* Telefonda sekmeler düzensiz sarmak yerine 2×2 ızgara */
+/* Telefonda sekmeler düzensiz sarmak yerine 2 sütunlu ızgara; tek kalan son sekme tam satır */
 @media (max-width: 520px) {
   .tabs {
     display: grid;
@@ -1171,6 +1171,9 @@
   }
   .tabs__btn {
     padding: 0 12px;
+  }
+  .tabs__btn:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 

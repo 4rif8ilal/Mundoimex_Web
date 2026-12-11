@@ -25,8 +25,8 @@ Tek aile: **Archivo Variable**. Başlıklar 750–800 ağırlık, sıkı harf ar
 | --- | --- |
 | Hero | Koyu zemin, dönen amblem + yörünge, altında 4 hızlı eylem (teklif, telefon, e-posta, adres) |
 | Hakkımızda (ayrı sayfa, `#/hakkimizda`) | `AboutPage`: sayılar, `Timeline` (tıklama, ok tuşu, otomatik oynatma), kalite politikası, logo hikâyesi. Ana sayfada yer almaz; menüde ve alt bilgide bağlantısı vardır |
-| Gümrük çözümleri | Sekmeler. İthalat/İhracat/Danışmanlık: `HoverSlider` (21st.dev "animated slideshow" uyarlaması; görsel yerine gruplanmış maddeler). Askıya alma: bilgi kutuları |
-| Lojistik çözümleri | Kara / Hava / Deniz: yan yana 3 resmi `ShowcaseCard` |
+| Gümrük çözümleri | Sekmeler. İthalat/İhracat/Danışmanlık: `HoverSlider` (21st.dev "animated slideshow" uyarlaması; görsel yerine gruplanmış maddeler). Transit / Teşvik: bilgi kutuları |
+| Lojistik çözümleri | Kara / Hava / Deniz / Multimodal: 4 resmi `ShowcaseCard` |
 | Depolama | 6 bilgi kutusu |
 | E-Gümrük, Kariyer, Teklif | `InfoCard` (21st.dev kart uyarlaması; dönen çerçeve). Tıklanınca ilgili pencere açılır |
 | İletişim | Üst menüden açılan pencere (Google Haritalar gömülü) + sayfa altında alt bilgi |

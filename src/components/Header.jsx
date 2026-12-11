@@ -55,6 +55,9 @@ function Dropdown({ item, onNavigate }) {
       className={`header__dd ${open ? 'is-open' : ''}`}
       onPointerEnter={enter}
       onPointerLeave={leave}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+      }}
     >
       <button className="header__link header__dd-btn" aria-expanded={open} aria-controls={id} onClick={toggle}>
         {item.label}
