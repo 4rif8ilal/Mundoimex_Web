@@ -64,6 +64,19 @@
       margin-top: auto; padding-top: 12px; font-weight: 700; color: var(--teal);
       display: inline-flex; align-items: center; gap: 6px;
     }
+    .demo--latest { margin-top: -36px; border-top-color: var(--turkuaz); }
+    .demo--latest ul { grid-template-columns: 1fr; }
+    @media (min-width: 760px) { .demo--latest ul { grid-template-columns: 1fr 1fr; column-gap: 32px; } }
+    .badge {
+      align-self: flex-start; padding: 4px 10px; border-radius: 999px;
+      background: rgba(74, 204, 212, 0.18); color: var(--teal);
+      font-size: 0.75rem; font-weight: 750; letter-spacing: 0.1em;
+    }
+    .round {
+      margin: 48px 0 16px; font-size: 0.8125rem; font-weight: 750;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-2);
+    }
+    .round + .grid { margin-top: 0; }
     .note { margin-top: 32px; color: var(--ink-2); font-size: 0.9375rem; }
     .note a { color: var(--teal); font-weight: 600; }
   </style>
@@ -72,13 +85,27 @@
   <header>
     <div class="wrap">
       <span class="eyebrow">Revizyon demoları</span>
-      <h1>Dört sürümü yan yana inceleyin</h1>
+      <h1>Revizyon sürümlerini inceleyin</h1>
       <p>Her kart sitenin ayrı bir sürümünü açar. Karşılaştırmak için sürümleri yeni sekmede açabilirsiniz.</p>
     </div>
   </header>
 
   <main>
     <div class="wrap">
+      <a class="demo demo--latest" href="5-revizyon-2/">
+        <span class="badge">GÜNCEL · 2. TUR</span>
+        <span class="num">05</span>
+        <h2>Yiğit'in son hâli + 2. tur revizeleri</h2>
+        <ul>
+          <li>Başlık: “Lojistik ve gümrükte, tam zamanında.”</li>
+          <li>Üst yazı tablet ve bilgisayarda tek satır</li>
+          <li>Telefon numarasında 4639’un üstünde “iMEX”</li>
+          <li>“Uzman ekibimiz bir telefon uzağınızda” ve numarayı gösteren ok</li>
+        </ul>
+        <span class="go">Demoyu aç →</span>
+      </a>
+
+      <h2 class="round">1. tur revizeleri</h2>
       <div class="grid">
         <a class="demo" href="1-metin/">
           <span class="num">01</span>
