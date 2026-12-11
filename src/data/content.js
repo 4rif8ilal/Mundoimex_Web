@@ -43,8 +43,9 @@ export const nav = [
 
 export const hero = {
   eyebrow: 'Global Lojistik – Dış Ticaret – Gümrük Danışmanlığı',
-  title: 'Lojistik, gümrük ve yolda, tam zamanında.',
+  title: 'Lojistik ve gümrükte, tam zamanında.',
   text: 'Yükünüz için konuşalım',
+  hint: 'Uzman ekibimiz bir telefon uzağınızda',
 };
 
 /* ---------- Hakkımızda (ayrı sayfa) ---------- */

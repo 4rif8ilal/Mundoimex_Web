@@ -2,6 +2,7 @@ import { Orbit } from '../components/Orbit.jsx';
 import { Reveal } from '../components/Reveal.jsx';
 import { Icon } from '../components/Icons.jsx';
 import { useModal } from '../components/Modal.jsx';
+import { PhoneNumber, phoneHref } from '../components/Phone.jsx';
 import { company, hero } from '../data/content.js';
 
 const transportChips = [
@@ -26,14 +27,20 @@ export function Hero() {
           <Reveal as="p" i={2} className="hero__sub">
             {hero.text}
           </Reveal>
+          <Reveal as="p" i={2} className="hero__hint">
+            {hero.hint}
+            <svg className="hero__hint-arrow" viewBox="0 0 28 28" aria-hidden="true">
+              <path d="M3 6c10 0 16 5 16 15M13.5 16.5l5.5 5.5 5.5-5.5" />
+            </svg>
+          </Reveal>
           <Reveal i={3} className="hero__actions">
             <button className="btn btn--primary" onClick={() => open('teklif')}>
               Teklif formu
               <Icon name="arrowRight" size={18} />
             </button>
-            <a className="btn btn--ghost" href={`tel:${company.phone.replace(/\s/g, '')}`}>
+            <a className="btn btn--ghost hero__phone" href={phoneHref}>
               <Icon name="phone" size={18} />
-              {company.phone}
+              <PhoneNumber float />
             </a>
           </Reveal>
         </div>
@@ -52,10 +59,12 @@ export function Hero() {
             </button>
           </li>
           <li>
-            <a className="quick__item" href={`tel:${company.phone.replace(/\s/g, '')}`}>
+            <a className="quick__item" href={phoneHref}>
               <Icon name="phone" size={20} />
               <span className="quick__k">Telefon</span>
-              <strong>{company.phone}</strong>
+              <strong>
+                <PhoneNumber />
+              </strong>
             </a>
           </li>
           <li>

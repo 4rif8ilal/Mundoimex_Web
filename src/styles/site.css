@@ -60,10 +60,32 @@
 .eyebrow--light {
   color: var(--turkuaz);
 }
+/*
+ * Üst yazı tek satır: yazı boyu metin sütununun genişliğine göre ayarlanır (cqi).
+ * Geniş sütunda kurumsal geniş harf aralığı; daralınca harfler normale döner ki
+ * okunur boyda kalsın. Telefon genişliğinde iki satıra izin verilir.
+ */
+.hero__copy {
+  container-type: inline-size;
+}
 .hero__eyebrow {
   font-stretch: 125%;
-  font-size: clamp(0.875rem, 1.05vw, 1rem);
+  font-size: min(1rem, 100cqi / 47);
   letter-spacing: 0.16em;
+  white-space: nowrap;
+}
+@container (max-width: 660px) {
+  .hero__eyebrow {
+    font-stretch: 100%;
+    font-size: min(0.9375rem, 100cqi / 35.5);
+    letter-spacing: 0.1em;
+  }
+}
+@container (max-width: 459px) {
+  .hero__eyebrow {
+    font-size: 0.8125rem;
+    white-space: normal;
+  }
 }
 .hero__eyebrow::before {
   display: none;
@@ -551,6 +573,71 @@
   align-items: center;
   gap: 12px;
   margin-top: 36px;
+}
+/* "Yükünüz için konuşalım" altında numarayı işaret eden kısa satır */
+.hero__hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 1.0625rem;
+  font-weight: 550;
+  color: var(--ink-inverse-2);
+}
+.hero__hint-arrow {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  margin-top: 8px;
+  fill: none;
+  stroke: var(--turkuaz);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hero__hint + .hero__actions {
+  margin-top: 18px;
+}
+/* Telefonda butonlar alt alta dizilir; ok telefonu değil teklif butonunu göstereceği için gizlenir. */
+@media (max-width: 479px) {
+  .hero__hint-arrow {
+    display: none;
+  }
+}
+.hero__actions .btn {
+  min-height: 54px;
+}
+.hero .hero__phone {
+  padding-top: 6px;
+  border-color: var(--turkuaz);
+}
+.hero .hero__phone:hover {
+  background: rgba(74, 204, 212, 0.12);
+  border-color: var(--turkuaz);
+}
+
+/* Telefon: son dört hanenin (4639 = iMEX) üstünde logodaki iMEX harfleri */
+.imex-num {
+  display: inline-block;
+  text-align: center;
+}
+.imex-num__mark {
+  display: block;
+  height: 0.62em;
+  width: auto;
+  aspect-ratio: 352 / 113;
+  margin: 0 auto 0.12em;
+}
+.imex-num--float {
+  position: relative;
+  line-height: 1;
+}
+.imex-num--float .imex-num__mark {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  margin: 0 0 0.1em;
+  transform: translateX(-50%);
 }
 
 .orbit {

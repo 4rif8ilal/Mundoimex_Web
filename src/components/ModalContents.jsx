@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Icon } from './Icons.jsx';
+import { PhoneNumber, phoneHref } from './Phone.jsx';
 import { company, egumruk, quoteServices } from '../data/content.js';
 
 /* Form gönderimi sunucu gerektirmez: kullanıcının e-posta uygulaması hazır mesajla açılır. */
@@ -180,14 +181,15 @@ export function ContactContent() {
 }
 
 export function ContactList({ inverse = false }) {
-  const tel = `tel:${company.phone.replace(/\s/g, '')}`;
   return (
     <ul className={`clist ${inverse ? 'clist--inverse' : ''}`}>
       <li>
         <Icon name="phone" />
         <div>
           <span className="clist__k">Telefon</span>
-          <a href={tel}>{company.phone}</a>
+          <a href={phoneHref}>
+            <PhoneNumber />
+          </a>
         </div>
       </li>
       <li>
