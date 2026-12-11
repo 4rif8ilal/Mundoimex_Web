@@ -43,14 +43,14 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
-  // Sayfa değişince: yeni sayfada tepeye çık; ana sayfaya bölüm bağlantısıyla dönüldüyse o bölüme in.
+  // Sayfa değişince: yeni sayfada anında tepeye çık; ana sayfaya bölüm bağlantısıyla dönüldüyse o bölüme in.
   useEffect(() => {
     const id = window.location.hash.slice(1);
-    const target = route === 'home' && id && !id.startsWith('/') ? document.getElementById(id) : null;
+    const target = route === 'home' && id && id !== 'top' && !id.startsWith('/') ? document.getElementById(id) : null;
     if (target) {
-      target.scrollIntoView();
+      target.scrollIntoView({ behavior: 'instant' });
     } else {
-      window.scrollTo(0, 0);
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
     }
   }, [route]);
 

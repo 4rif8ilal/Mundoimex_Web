@@ -104,8 +104,22 @@ export function Header() {
   return (
     <header className={`header ${scrolled ? 'is-scrolled' : ''} ${open ? 'is-open' : ''}`}>
       <div className="header__row">
-        <a href="#top" className="header__brand" aria-label="Mundoimex ana sayfa" onClick={() => setOpen(false)}>
-          <Wordmark service="lojistik" size={26} />
+        <a
+          href="#top"
+          className="header__brand"
+          aria-label="Mundoimex ana sayfa"
+          onClick={(e) => {
+            setOpen(false);
+            if (window.location.hash !== '#/hakkimizda') {
+              e.preventDefault();
+              if (window.location.hash) {
+                window.history.replaceState(null, '', window.location.pathname + window.location.search);
+              }
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+          }}
+        >
+          <Wordmark size={26} />
         </a>
 
         <nav id="ana-menu" className="header__nav" aria-label="Ana menü">

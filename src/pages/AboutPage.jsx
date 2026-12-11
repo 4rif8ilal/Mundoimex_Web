@@ -2,22 +2,10 @@ import { Emblem, Wordmark } from '../components/Logo.jsx';
 import { Orbit } from '../components/Orbit.jsx';
 import { Icon } from '../components/Icons.jsx';
 import { Reveal } from '../components/Reveal.jsx';
-import { Timeline } from '../components/Timeline.jsx';
 import { useModal } from '../components/Modal.jsx';
-import { about, aboutStats, company, quality, logoStory, timeline } from '../data/content.js';
+import { about, aboutStats, company, quality, logoStory } from '../data/content.js';
 
-// Tarihçedeki duraklar, yörüngede dikey eksene göre simetrik dizildi (konumlar görselin %x, %y değeridir).
-// Üst ve alt ortada birer etiket, aralarında iki çift; yukarıdan aşağı, soldan sağa okununca sıra kronolojiktir.
-const milestoneChips = [
-  { icon: 'user', label: 'ONEL', at: [50, 4] },
-  { icon: 'map', label: '5 bölgede şube', at: [12, 30] },
-  { icon: 'truck', label: 'Lojistik', at: [88, 30] },
-  { icon: 'check', label: 'Sigorta', at: [12, 70] },
-  { icon: 'globe', label: 'DHL', at: [88, 70] },
-  { icon: 'clock', label: '2015', at: [50, 96] },
-];
-
-/** Hakkımızda: tarihçe, kalite politikası ve logonun hikâyesi. Ana sayfadan ayrıdır. */
+/** Hakkımızda: kurumsal tanıtım, kalite politikası ve logonun hikâyesi. Ana sayfadan ayrıdır. */
 export function AboutPage() {
   const { open } = useModal();
   return (
@@ -26,17 +14,21 @@ export function AboutPage() {
         <div className="wrap hero__grid">
           <div className="hero__copy">
             <Reveal as="p" className="eyebrow eyebrow--light">
-              Hakkımızda
+              {about.eyebrow}
             </Reveal>
             <Reveal as="h1" i={1} id="about-title" className="hero__title">
               {about.title}
             </Reveal>
-            <Reveal as="p" i={2} className="lead hero__lead">
-              {about.text}
+            <Reveal i={2} className="hero__lead-stack">
+              {about.paragraphs.map((p) => (
+                <p key={p.slice(0, 24)} className="lead hero__lead">
+                  {p}
+                </p>
+              ))}
             </Reveal>
           </div>
           <Reveal i={2} className="hero__visual">
-            <Orbit chips={milestoneChips} />
+            <Orbit />
           </Reveal>
         </div>
 
@@ -49,21 +41,6 @@ export function AboutPage() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      <section className="section" aria-labelledby="tarihce-title">
-        <div className="wrap">
-          <div className="section__head">
-            <Reveal as="p" className="eyebrow">
-              Tarihçe
-            </Reveal>
-            <Reveal as="h2" i={1} id="tarihce-title" className="h2">
-              Mundoimex’in yolculuğu
-            </Reveal>
-          </div>
-          {/* Reveal ile sarılmaz: çok uzun (scroll ile sabitlenen) alan, görünürlük eşiğine geç ulaşır. */}
-          <Timeline steps={timeline} />
         </div>
       </section>
 

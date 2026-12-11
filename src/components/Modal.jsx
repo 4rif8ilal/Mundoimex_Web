@@ -5,6 +5,9 @@ const ModalContext = createContext({ open: () => {}, close: () => {}, active: nu
 
 export const useModal = () => useContext(ModalContext);
 
+const FOCUSABLE =
+  'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), iframe, [tabindex]:not([tabindex="-1"])';
+
 /** Tek bir açık pencere tutar; `modals` { anahtar: { title, kicker, size, render } } haritasıdır. */
 export function ModalProvider({ modals, children }) {
   const [active, setActive] = useState(null);
@@ -35,7 +38,26 @@ function Dialog({ spec, onClose }) {
     document.body.style.overflow = 'hidden';
     ref.current?.focus();
     const onKey = (e) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        onClose();
+        return;
+      }
+      if (e.key === 'Tab' && ref.current) {
+        const nodes = Array.from(ref.current.querySelectorAll(FOCUSABLE));
+        if (nodes.length === 0) {
+          e.preventDefault();
+          return;
+        }
+        const first = nodes[0];
+        const last = nodes[nodes.length - 1];
+        if (e.shiftKey && (document.activeElement === first || document.activeElement === ref.current)) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
     window.addEventListener('keydown', onKey);
     return () => {

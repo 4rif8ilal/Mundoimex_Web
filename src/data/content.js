@@ -6,7 +6,7 @@ export const company = {
   legal: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.',
   tagline: 'Global Lojistik ve Dış Ticaret',
   slogan: 'Tam Zamanında',
-  phone: '+90 212 852 4640',
+  phone: '+90 212 852 4639',
   email: 'mundoimex@mundoimex.com',
   address: [
     'Yeşilköy Mah. Atatürk Cad. EGS Business Park',
@@ -43,66 +43,26 @@ export const nav = [
 
 export const hero = {
   eyebrow: 'Global Lojistik – Dış Ticaret – Gümrük Danışmanlığı',
-  ctaNote: 'Yükünüz için konuşalım.',
-  title: 'Gümrükte ve yolda, tam zamanında.',
-  text: 'Kara, hava ve deniz taşımacılığı ile gümrüklü antrepo hizmetlerini; ithalat, ihracat ve danışmanlık süreçleriyle tek çatı altında, uçtan uca yönetiyoruz.',
+  title: 'Lojistik, gümrük ve yolda, tam zamanında.',
+  text: 'Yükünüz için konuşalım',
 };
 
 /* ---------- Hakkımızda (ayrı sayfa) ---------- */
 
 export const aboutStats = [
-  { value: '25+', label: 'Yıllık sektör tecrübesi' },
   { value: '2015', label: 'Mundoimex’in kuruluşu' },
-  { value: '3', label: 'Taşıma modu: kara, hava, deniz' },
+  { value: '4', label: 'Taşıma modu: kara, hava, deniz, multimodal' },
+  { value: '360°', label: 'Lojistik, gümrükleme, sigorta ve danışmanlık' },
 ];
 
 export const about = {
-  title: 'Sektördeki tecrübe, yeni bir çatı altında.',
-  text: 'Mundoimex Global Lojistik ve Dış Ticaret A.Ş.’nin kuruluşu yeni olsa da kurucu ortağımız ve yönetim kurulu başkanımız Rıdvan Haliloğlu’nun sektördeki tecrübesi yirmibeş yıllık bir geçmişe sahiptir.',
+  eyebrow: 'Mundoimex',
+  title: 'Hakkımızda',
+  paragraphs: [
+    'Mundoimex, 2015 yılında Yetkilendirilmiş Gümrük Müşaviri Rıdvan Haliloğlu tarafından kurulmuştur. Dış ticaret ve lojistik alanlarında hizmet veren şirketimiz; deniz, hava ve kara taşımacılığının yanı sıra gümrükleme, sigorta ve danışmanlık süreçlerinde müşterilerine destek olur.',
+    'Her işte ihtiyaçları doğru anlamaya, açık iletişim kurmaya ve güvenilir hizmet sunmaya önem veririz. Amacımız, dış ticaret süreçlerini müşterilerimiz için daha düzenli ve kolay hale getirmektir.',
+  ],
 };
-
-export const timeline = [
-  {
-    when: '25 yıl',
-    tag: 'Tecrübe',
-    icon: 'clock',
-    tone: 'turkuaz',
-    title: 'Dış ticaret ve gümrükte bir kariyer',
-    text: 'Kurucu ortağımız ve yönetim kurulu başkanımız Rıdvan Haliloğlu’nun sektördeki tecrübesi yirmibeş yıllık bir geçmişe sahiptir.',
-  },
-  {
-    when: 'ONEL',
-    tag: 'İlk şirket',
-    icon: 'user',
-    tone: 'lojistik',
-    title: 'ONEL Gümrük Müşavirliği',
-    text: 'Kurduğu ve yönettiği ONEL Gümrük Müşavirliği’ni Türkiye’nin beş farklı bölgesinde şubeler kurarak büyüttü ve yüz çalışanlı bir işletmeye dönüştürdü.',
-  },
-  {
-    when: 'Büyüme',
-    tag: 'Entegrasyon',
-    icon: 'truck',
-    tone: 'turkuaz',
-    title: 'Lojistik ve sigorta ile güçlenen yapı',
-    text: 'Gümrükleme şirketini önce bir lojistik şirketiyle, ardından bir sigorta şirketiyle destekleyerek yapıyı güçlendirdi.',
-  },
-  {
-    when: 'DHL',
-    tag: 'Global deneyim',
-    icon: 'globe',
-    tone: 'lojistik',
-    title: 'DHL Global Forwarding',
-    text: 'Korn Ferry International’ın MENAT Bölge Başkanı Şerif Kaynar tarafından DHL Global Forwarding’e yönetici olarak transfer edildi. Yaklaşık dört yıl boyunca sıfırdan bir gümrük departmanı kurdu ve geliştirdi.',
-  },
-  {
-    when: '2015',
-    tag: 'Kuruluş',
-    icon: 'check',
-    tone: 'lojistik',
-    title: 'Mundoimex doğdu',
-    text: 'DHL’deki proje tamamlandıktan sonra kendi isteğiyle ayrılarak 2015 yılında Mundoimex’i kurdu. Bugün “Tam Zamanında” ilkesiyle hizmet veriyoruz.',
-  },
-];
 
 export const quality = {
   title: 'Kalite politikamız',

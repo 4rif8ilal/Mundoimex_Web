@@ -27,7 +27,7 @@ Mundoimex’in **“Tam Zamanında”** ilkesi doğrultusunda tasarlanan bu aray
 | Adres | İçerik |
 | --- | --- |
 | `/` | **Ana Sayfa:** Dönen ekinoks amblemli Hero ve 4 hızlı erişim aksiyonu, **Gümrük Çözümleri** (İthalat, İhracat, Transit, Teşvik, Danışmanlık sekmeleri), **Lojistik Çözümleri** (Kara, Hava, Deniz, Multimodal özel vektör kartları), **Depolama** (antrepo ve depo yönetimi) ve **Dijital Hizmetler** (E-Gümrük, Kariyer, Teklif) |
-| `/#/hakkimizda` | **Hakkımızda:** Temel göstergeler, kaydırma duyarlı etkileşimli **Tarihçe Zaman Çizgisi**, **Kalite Politikası**, **Logonun Hikâyesi**, Pantone renk kartelası ve **Kurumsal Logo & Ünvan** |
+| `/#/hakkimizda` | **Hakkımızda:** Kurumsal tanıtım, temel göstergeler, **Kalite Politikası**, **Logonun Hikâyesi**, Pantone renk kartelası ve **Kurumsal Logo & Ünvan** |
 
 ### Açılır Pencereler (Modal)
 
@@ -54,8 +54,7 @@ Klavye erişilebilirliğine (`Esc`, odak geri dönüşü, dış tıklama) sahip 
 ```text
 ├── public/                 # SVG ve PNG favicon dosyaları ile statik varlıklar
 ├── src/
-│   ├── assets/             # Yüksek çözünürlüklü amblem görseli
-│   ├── components/         # Logo, logoPaths, Header, Footer, Orbit, Timeline, HoverSlider, Vehicles, Modal
+│   ├── components/         # Logo, logoPaths, Header, Footer, Orbit, HoverSlider, Vehicles, Modal
 │   ├── data/
 │   │   └── content.js      # Tüm site metinleri, şirket ünvanları ve iletişim verileri
 │   ├── pages/              # Site (Ana Sayfa) ve AboutPage (Hakkımızda)

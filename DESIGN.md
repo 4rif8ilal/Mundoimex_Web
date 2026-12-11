@@ -24,7 +24,7 @@ Tek aile: **Archivo Variable**. Başlıklar 750–800 ağırlık, sıkı harf ar
 | Bölüm | Bileşen |
 | --- | --- |
 | Hero | Koyu zemin, dönen amblem + yörünge, altında 4 hızlı eylem (teklif, telefon, e-posta, adres) |
-| Hakkımızda (ayrı sayfa, `#/hakkimizda`) | `AboutPage`: sayılar, `Timeline` (tıklama, ok tuşu, otomatik oynatma), kalite politikası, logo hikâyesi. Ana sayfada yer almaz; menüde ve alt bilgide bağlantısı vardır |
+| Hakkımızda (ayrı sayfa, `#/hakkimizda`) | `AboutPage`: kurumsal tanıtım, sayılar, kalite politikası, logo hikâyesi. Ana sayfada yer almaz; menüde ve alt bilgide bağlantısı vardır |
 | Gümrük çözümleri | Sekmeler. İthalat/İhracat/Danışmanlık: `HoverSlider` (21st.dev "animated slideshow" uyarlaması; görsel yerine gruplanmış maddeler). Transit / Teşvik: bilgi kutuları |
 | Lojistik çözümleri | Kara / Hava / Deniz / Multimodal: 4 resmi `ShowcaseCard` |
 | Depolama | 6 bilgi kutusu |
@@ -44,6 +44,6 @@ npm run dev
 ## Açık noktalar
 
 - Logolar (`MUNDOiMEX`, bağımsız ekinoks amblemi ve Open Sans Platin ünvan alt yazıları), resmi kurumsal kimlik PDF dosyasından birebir SVG vektör yolları olarak çıkarılmıştır (`src/components/logoPaths.js`, `src/components/Logo.jsx`).
-- Araç görselleri (`public/img`) eski siteden, düşük çözünürlüklü; yüksek çözünürlüklü sürümleri istenmeli.
+- Lojistik araç görselleri kurumsal renklerle özel SVG illüstrasyonlar olarak çizilmiştir (`src/components/Vehicles.jsx`).
 - Formlar gerçek bir e-posta/API servisine bağlanmadı (şimdilik `mailto:`). Kariyer formunda CV eki için dosya yükleme backend gerektirir.
 - Sitedeki metinlerde yazım hataları düzeltildi ve tekrar eden maddeler birleştirildi (`src/data/content.js`).
